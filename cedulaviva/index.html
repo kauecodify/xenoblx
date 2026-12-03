@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CedulaViva — cedula estudantil digital auditavel</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">CedulaViva</span><span class="tag" data-i18n="tagline"></span></div>
+  <nav id="tabs"></nav>
+  <div class="row">
+    <button id="btn-share" class="ghost" data-i18n="action.share"></button>
+    <button id="btn-print" class="ghost" data-i18n="action.print"></button>
+    <button id="theme-toggle" class="ghost" aria-label="theme">&#9673;</button>
+    <button id="lang-toggle" class="ghost">pt-BR</button>
+  </div>
+</header>
+
+<main>
+  <section id="tab-cedula" class="tab">
+    <h2 data-i18n="cedula.title"></h2>
+    <p class="hint" data-i18n="cedula.hint"></p>
+
+    <div class="scene" id="scene">
+      <div class="float">
+        <div class="card3d" id="card3d">
+          <div class="face front">
+            <div class="photo-empty" id="photo-slot" data-i18n="cedula.photoEmpty"></div>
+            <div class="id-fields">
+              <span class="label" data-i18n="field.name"></span><span class="version-badge" id="badge-version">v1</span>
+              <span class="value name" id="v-name"></span>
+              <span class="label" data-i18n="field.enrollment"></span><span class="value" id="v-enrollment"></span>
+              <span class="label" data-i18n="field.course"></span><span class="value" id="v-course"></span>
+              <span class="label" data-i18n="field.institution"></span><span class="value" id="v-institution"></span>
+              <span class="label" data-i18n="field.validUntil"></span><span class="value" id="v-valid"></span>
+              <div class="qr" id="qr-slot"></div>
+            </div>
+            <div class="shine"></div>
+          </div>
+          <div class="face back">
+            <div class="back-cols">
+              <div class="back-col">
+                <h4 data-i18n="cedula.rulesTitle"></h4>
+                <ul class="rules-list" id="rules-list"></ul>
+              </div>
+              <div class="back-col">
+                <h4 data-i18n="cedula.signatureTitle"></h4>
+                <div class="signature-box">
+                  <canvas id="sig-canvas" width="300" height="90"></canvas>
+                </div>
+                <h4 data-i18n="cedula.observationsTitle"></h4>
+                <p class="allergies" id="v-observations"></p>
+              </div>
+            </div>
+            <div class="shine"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row no-print">
+      <button id="btn-photo" data-i18n="action.updatePhoto"></button>
+      <button id="btn-camera" class="ghost" data-i18n="action.camera"></button>
+      <button id="btn-flip" class="ghost" data-i18n="action.flip"></button>
+      <button id="btn-sign-clear" class="ghost" data-i18n="action.clearSignature"></button>
+      <input type="file" id="photo-input" accept="image/*" capture="user" class="hidden" />
+    </div>
+
+    <h3 data-i18n="cedula.editTitle"></h3>
+    <form class="edit-grid" id="edit-form">
+      <div><label data-i18n="field.name"></label><input id="e-name" /></div>
+      <div><label data-i18n="field.enrollment"></label><input id="e-enrollment" /></div>
+      <div><label data-i18n="field.course"></label><input id="e-course" /></div>
+      <div><label data-i18n="field.institution"></label><input id="e-institution" /></div>
+      <div><label data-i18n="field.validUntil"></label><input id="e-valid" type="date" /></div>
+      <div style="grid-column: 1 / -1;"><label data-i18n="field.observations"></label><textarea id="e-observations"></textarea></div>
+      <div style="grid-column: 1 / -1;" class="row">
+        <button type="submit" id="btn-save" data-i18n="action.save"></button>
+        <span class="hint" data-i18n="cedula.saveHint"></span>
+      </div>
+    </form>
+  </section>
+
+  <section id="tab-modificacoes" class="tab hidden">
+    <h2 data-i18n="mods.title"></h2>
+    <p class="hint" data-i18n="mods.hint"></p>
+    <div id="versions-list"></div>
+    <div class="row no-print">
+      <button id="btn-export" class="ghost" data-i18n="action.export"></button>
+      <button id="btn-import" class="ghost" data-i18n="action.import"></button>
+      <input type="file" id="import-input" accept="application/json" class="hidden" />
+    </div>
+  </section>
+
+  <section id="tab-comunidade" class="tab hidden">
+    <h2 data-i18n="comm.title"></h2>
+    <p class="hint" data-i18n="comm.hint"></p>
+    <label class="row"><input type="checkbox" id="anon-vote" /> <span data-i18n="comm.anon"></span></label>
+    <div id="demands-list"></div>
+    <p class="hint" data-i18n="comm.deferred"></p>
+  </section>
+
+  <section id="tab-config" class="tab hidden">
+    <h2 data-i18n="conf.title"></h2>
+    <div class="card">
+      <p class="hint" data-i18n="conf.lgpd"></p>
+      <p class="hint" data-i18n="conf.offline"></p>
+      <div class="row">
+        <button id="btn-clear" class="ghost" data-i18n="action.clear"></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="camera-dialog">
+  <h3 data-i18n="camera.title"></h3>
+  <video id="camera-video" autoplay playsinline muted></video>
+  <div class="row">
+    <button id="btn-capture" data-i18n="camera.capture"></button>
+    <button id="btn-camera-close" class="ghost" data-i18n="camera.close"></button>
+  </div>
+  <p class="hint" data-i18n="camera.hint"></p>
+</dialog>
+
+<footer><span data-i18n="footer"></span></footer>
+<script src="app.js"></script>
+</body>
+</html>
