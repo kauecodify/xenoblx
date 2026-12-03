@@ -1,0 +1,16 @@
+name: "Sérum niacinamida 5%"
+ph: 6.0
+claim: "Sérum oil-control"
+process: "Fase aquosa: dissolver ativos abaixo de 40C. Ajustar pH para 6.0."
+components:
+  - {inci: Water, pct: 82.7, phase: water}
+  - {inci: Niacinamide, pct: 5.0, phase: water}
+  - {inci: Zinc PCA, pct: 0.5, phase: water}
+  - {inci: Panthenol, pct: 1.0, phase: water}
+  - {inci: Glycerin, pct: 5.0, phase: water}
+  - {inci: Propylene Glycol, pct: 3.0, phase: water}
+  - {inci: Phenoxyethanol, pct: 0.8, phase: water}
+  - {inci: Ethylhexylglycerin, pct: 0.5, phase: water}
+  - {inci: Hydroxyethylcellulose, pct: 1.0, phase: water}
+  - {inci: Disodium EDTA, pct: 0.2, phase: water}
+  - {inci: Citric Acid, pct: 0.3, phase: water}

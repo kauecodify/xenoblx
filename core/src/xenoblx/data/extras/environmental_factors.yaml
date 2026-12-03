@@ -1,0 +1,22 @@
+version: "2026.02.1"
+note: "Fatores estimados por kg de ingrediente (cradle-to-gate, ordem de grandeza). Fontes: ecoinvent simplificado, literaturas LCA. Estimativas educativas."
+factors:
+  water:       {co2e_kg_per_kg: 0.001, water_l_per_kg: 1.0}
+  humectant:   {co2e_kg_per_kg: 1.5,   water_l_per_kg: 8.0}
+  solvent:     {co2e_kg_per_kg: 2.5,   water_l_per_kg: 10.0}
+  emollient:   {co2e_kg_per_kg: 2.8,   water_l_per_kg: 9.0}
+  oil:         {co2e_kg_per_kg: 2.2,   water_l_per_kg: 12.0}
+  surfactant:  {co2e_kg_per_kg: 3.5,   water_l_per_kg: 14.0}
+  emulsifier:  {co2e_kg_per_kg: 3.2,   water_l_per_kg: 13.0}
+  active:      {co2e_kg_per_kg: 12.0,  water_l_per_kg: 40.0}
+  antioxidant: {co2e_kg_per_kg: 14.0,  water_l_per_kg: 45.0}
+  preservative: {co2e_kg_per_kg: 4.0,   water_l_per_kg: 15.0}
+  thickener:   {co2e_kg_per_kg: 5.0,   water_l_per_kg: 20.0}
+  uv_filter:   {co2e_kg_per_kg: 9.0,   water_l_per_kg: 30.0}
+  colorant:    {co2e_kg_per_kg: 6.0,   water_l_per_kg: 22.0}
+  fragrance:   {co2e_kg_per_kg: 8.0,   water_l_per_kg: 26.0}
+  extract:     {co2e_kg_per_kg: 6.5,   water_l_per_kg: 60.0}
+  polymer:     {co2e_kg_per_kg: 5.5,   water_l_per_kg: 18.0}
+  chelator:    {co2e_kg_per_kg: 4.5,   water_l_per_kg: 16.0}
+  solubilizer: {co2e_kg_per_kg: 3.8,   water_l_per_kg: 15.0}
+  other:       {co2e_kg_per_kg: 3.0,   water_l_per_kg: 12.0}

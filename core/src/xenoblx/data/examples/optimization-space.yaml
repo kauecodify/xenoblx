@@ -1,0 +1,4 @@
+space:
+  - {inci: Niacinamide, pct_min: 2.0, pct_max: 8.0, phase: water}
+  - {inci: Glycerin, pct_min: 3.0, pct_max: 8.0, phase: water}
+  - {inci: Panthenol, pct_min: 0.5, pct_max: 2.0, phase: water}

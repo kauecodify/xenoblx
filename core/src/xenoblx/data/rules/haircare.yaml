@@ -1,0 +1,109 @@
+version: "2026.02.1"
+rules:
+  - id: HAIR-001
+    severity: regulatory
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Resorcinol
+        - kind: pct_above
+          ingredient: Resorcinol
+          value: 5.0
+    message: Resorcinol acima de 5% excede o limite para produtos capilares (UE).
+    rationale: O anexo III permite resorcinol apenas em produtos capilares com maximo de 5%.
+    confidence: 0.9
+    source: "Reg. (EC) 1223/2009 Annex III"
+  - id: HAIR-002
+    severity: regulatory
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Zinc Pyrithione
+        - kind: pct_above
+          ingredient: Zinc Pyrithione
+          value: 1.0
+    message: Piritionato de zinco acima de 1% em shampoo excede limite.
+    rationale: Limite UE 1% rinse-off; couro cabeludo 0.5% em novas diretrizes.
+    confidence: 0.9
+    source: "Reg. (EU) 2022/1181"
+  - id: HAIR-003
+    severity: regulatory
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Piroctone Olamine
+        - kind: pct_above
+          ingredient: Piroctone Olamine
+          value: 1.0
+    message: Piroctone olamine acima de 1% em rinse-off excede limite UE.
+    rationale: Anexo V limita a 1% em produtos enxaguaveis para caspa.
+    confidence: 0.9
+    source: "Reg. (EC) 1223/2009 Annex V"
+  - id: HAIR-004
+    severity: regulatory
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Climbazole
+        - kind: pct_above
+          ingredient: Climbazole
+          value: 0.5
+    message: Climbazole acima de 0.5% em rinse-off excede limite UE.
+    rationale: Anexo V limita a 0.5% em produtos enxaguaveis.
+    confidence: 0.9
+    source: "Reg. (EC) 1223/2009 Annex V"
+  - id: HAIR-005
+    severity: info
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Hydrolyzed Keratin
+        - kind: ingredient_any
+          values: [Sodium Lauryl Sulfate, Ammonium Lauryl Sulfate]
+    message: Sulfatos fortes lavam a proteina reposta em tratamentos capilares.
+    rationale: Detergentes sulfatados removem depositos de queratina hidrolisada mais rapido, reduzindo o efeito de reconstrucao.
+    confidence: 0.5
+    source: "Pratica de haircare"
+  - id: HAIR-006
+    severity: info
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Dimethicone
+        - kind: ingredient
+          ingredient: Amodimethicone
+    message: Acumulo de silicones com uso continuo sem shampoo de limpeza profunda.
+    rationale: Silicones nao-soluveis em agua se acumulam; amodimethicone e catinico e adere mais; intercalar shampoo clarified.
+    confidence: 0.45
+    source: "Literatura de haircare"
+  - id: HAIR-007
+    severity: low
+    category: haircare
+    when:
+      all:
+        - kind: ph_above
+          value: 7.0
+    message: pH acima de 7 intumesc e a cuticula do fio.
+    rationale: Cabelos saudaveis tem pH 4-5.5; formula alcalina abre escamas da cuticula e aumenta atrito/embargo.
+    confidence: 0.6
+    source: "Literatura capilar"
+  - id: HAIR-008
+    severity: low
+    category: haircare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Sodium Chloride
+        - kind: pct_above
+          ingredient: Sodium Chloride
+          value: 2.0
+    message: Sal alto em shampoo de uso pos-quimica resseca o fio.
+    rationale: Cloreto de sodio em alta carga aumenta rigidez e frizz, principalmente em fios porosos pos-descoloracao.
+    confidence: 0.45
+    source: "Pratica de haircare"

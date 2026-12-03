@@ -1,0 +1,29 @@
+version: "2026.02.1"
+note: "Cotações ilustrativas de fornecedores para a calculadora de custo. Substitua pelos seus contratos."
+suppliers:
+  - name: "Fornecedor A (nacional)"
+    currency: BRL
+    lead_time_days: 7
+    moq_kg: 1
+    prices:
+      Niacinamide: 95
+      Glycerin: 14
+      Ascorbic Acid: 180
+      Retinol: 1400
+      Salicylic Acid: 65
+      Phenoxyethanol: 38
+      Dimethicone: 30
+      Sodium Hyaluronate: 850
+  - name: "Fornecedor B (importado)"
+    currency: BRL
+    lead_time_days: 30
+    moq_kg: 25
+    prices:
+      Niacinamide: 72
+      Glycerin: 11
+      Ascorbic Acid: 150
+      Retinol: 1150
+      Salicylic Acid: 52
+      Phenoxyethanol: 29
+      Dimethicone: 24
+      Sodium Hyaluronate: 690

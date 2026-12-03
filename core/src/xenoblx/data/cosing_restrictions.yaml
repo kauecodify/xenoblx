@@ -1,0 +1,60 @@
+version: "2026.02.1"
+note: "Snapshot curado de restrições relevantes (COSING / Reg. EC 1223/2009). Verifique sempre o anexo vigente."
+restrictions:
+  - inci: Salicylic Acid
+    max_pct: 2.0
+    scope: leave-on (skin)
+    note: "Anexo III; exclusões para produtos específicos."
+    reference: "Reg. (EC) 1223/2009 Annex III"
+  - inci: Arbutin
+    synonyms: ["beta-Arbutin"]
+    max_pct: 2.0
+    scope: face cream
+    note: "SCCS; 0.5% para desodorantes."
+    reference: "SCCS/1642/22"
+  - inci: Phenoxyethanol
+    max_pct: 1.0
+    scope: all
+    reference: "SCCS/1575/16"
+  - inci: Methylisothiazolinone
+    max_pct: 0.0
+    scope: leave-on
+    note: "Proibido em leave-on."
+    reference: "Reg. (EU) 2016/1198"
+  - inci: Hydroquinone
+    max_pct: 0.0
+    scope: all cosmetics
+    note: "Proibido em cosméticos; uso dermatológico fora do escopo."
+    reference: "Annex II"
+  - inci: Triclosan
+    max_pct: 0.3
+    scope: restricted categories
+    reference: "Annex V"
+  - inci: Homosalate
+    max_pct: 7.34
+    scope: face product
+    reference: "Reg. (EU) 2022/2195"
+  - inci: Retinol
+    synonyms: ["Retinyl Acetate", "Retinyl Palmitate"]
+    max_pct: 0.3
+    scope: face product (as retinol equivalent)
+    note: "0.05% para corpo/lotion; declarar equivalente retinol."
+    reference: "Reg. (EU) 2024/996"
+  - inci: Glycolic Acid
+    synonyms: ["Lactic Acid"]
+    max_pct: 10.0
+    scope: leave-on, pH >= 3.5
+    reference: "Annex III / SCCS"
+  - inci: Resorcinol
+    max_pct: 5.0
+    scope: hair products only
+    reference: "Annex III"
+  - inci: Zinc Pyrithione
+    max_pct: 1.0
+    scope: rinse-off
+    reference: "Reg. (EU) 2022/1181"
+  - inci: Propylparaben
+    synonyms: ["Butylparaben"]
+    max_pct: 0.14
+    scope: sum of propyl+butyl
+    reference: "Annex III"

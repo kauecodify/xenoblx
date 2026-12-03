@@ -1,0 +1,12 @@
+id: phigment-tatuagem-v1
+substrate: tattoo
+source_system: phigment
+confidence: 0.45
+validated: false
+notes: "Perfil para tatuagem (pHigment). Não validado; uso experimental."
+points:
+  - {rgb: [205, 60, 110], ph: 5.5}
+  - {rgb: [215, 80, 126], ph: 5.9}
+  - {rgb: [228, 104, 148], ph: 6.4}
+  - {rgb: [240, 132, 172], ph: 6.9}
+  - {rgb: [249, 162, 198], ph: 7.4}

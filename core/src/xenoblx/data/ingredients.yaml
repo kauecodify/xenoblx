@@ -1,0 +1,5188 @@
+version: 2026.02.1
+source_policy: Curada manualmente; SMILES das moleculas puras verificados contra PubChem (ConnectivitySMILES) e
+  RDKit. Misturas, polimeros, particulas e extratos ficam com smiles null por honestidade de dados.
+count: 400
+ingredients:
+- inci: Water
+  canonical_name: Water
+  synonyms:
+  - Aqua
+  - Eau
+  smiles: O
+  category: water
+  typical_use_pct_min: 0
+  typical_use_pct_max: 100
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 0.1
+  notes: 'Solvente universal. Formula PubChem: H2O. Valores de literatura (Hansen).'
+  source: curated
+  hsp:
+    d: 15.6
+    p: 16.0
+    h: 42.3
+- inci: Glycerin
+  canonical_name: Glycerin
+  synonyms:
+  - Glycerol
+  - Glicerina
+  smiles: C(C(CO)O)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 30
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 2.0
+  notes: 'Umectante padrao-ouro. Formula PubChem: C3H8O3. Valores de literatura (Hansen).'
+  source: curated
+  hsp:
+    d: 17.4
+    p: 12.0
+    h: 29.3
+- inci: Propylene Glycol
+  canonical_name: Propylene Glycol
+  synonyms:
+  - Propanodiol-1,2
+  smiles: CC(CO)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 20
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 2.5
+  notes: 'Formula PubChem: C3H8O2. Valores de literatura (Hansen).'
+  source: curated
+  hsp:
+    d: 16.4
+    p: 11.4
+    h: 22.5
+- inci: Butylene Glycol
+  canonical_name: Butylene Glycol
+  synonyms: []
+  smiles: CC(CCO)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Formula PubChem: C4H10O2.'
+  source: curated
+- inci: Pentylene Glycol
+  canonical_name: Pentylene Glycol
+  synonyms: []
+  smiles: CCCC(CO)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Umectante com apoio antimicrobiano. Formula PubChem: C5H12O2.'
+  source: curated
+- inci: Propanediol
+  canonical_name: Propanediol
+  synonyms:
+  - 1,3-Propanediol
+  smiles: C(CO)CO
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: 'Formula PubChem: C3H8O2.'
+  source: curated
+- inci: Dipropylene Glycol
+  canonical_name: Dipropylene Glycol
+  synonyms: []
+  smiles: CC(CO)OC(C)CO.CC(COCC(C)O)O
+  category: solvent
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Formula PubChem: C12H28O6.'
+  source: curated
+- inci: Ethoxydiglycol
+  canonical_name: Ethoxydiglycol
+  synonyms:
+  - Diethylene Glycol Monoethyl Ether
+  smiles: CCOCCOCCO
+  category: solvent
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: 'Solubilizante de ativos. Formula PubChem: C6H14O3.'
+  source: curated
+- inci: Caprylyl Glycol
+  canonical_name: Caprylyl Glycol
+  synonyms: []
+  smiles: CCCCCCC(CO)O
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Coadjuvante de conservacao. Formula PubChem: C8H18O2.'
+  source: curated
+- inci: 1,2-Hexanediol
+  canonical_name: 1,2-Hexanediol
+  synonyms:
+  - Hexanediol
+  smiles: CCCCC(CO)O
+  category: humectant
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Formula PubChem: C6H14O2.'
+  source: curated
+- inci: Sorbitol
+  canonical_name: Sorbitol
+  synonyms: []
+  smiles: C(C(C(C(C(CO)O)O)O)O)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 2.0
+  notes: 'Formula PubChem: C6H14O6.'
+  source: curated
+- inci: Urea
+  canonical_name: Urea
+  synonyms: []
+  smiles: C(=O)(N)N
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 20
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 2.0
+  notes: 'Queratolitico em altas concentracoes. Formula PubChem: CH4N2O.'
+  source: curated
+- inci: Alcohol
+  canonical_name: Alcohol
+  synonyms:
+  - Ethanol
+  smiles: CCO
+  category: solvent
+  typical_use_pct_min: 0
+  typical_use_pct_max: 70
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 1.5
+  notes: 'Desengordurante; alto % resseca. Formula PubChem: C2H6O. Valores de literatura (Hansen).'
+  source: curated
+  hsp:
+    d: 15.8
+    p: 8.8
+    h: 19.4
+- inci: Isopropyl Alcohol
+  canonical_name: Isopropyl Alcohol
+  synonyms: []
+  smiles: CC(C)O
+  category: solvent
+  typical_use_pct_min: 0
+  typical_use_pct_max: 30
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 1.5
+  notes: 'Formula PubChem: C3H8O.'
+  source: curated
+- inci: Glycolic Acid
+  canonical_name: Glycolic Acid
+  synonyms: []
+  smiles: C(C(=O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 3.5
+  - 5.0
+  incompatibilities:
+  - Retinol
+  - Salicylic Acid
+  cost_per_kg: 8.0
+  notes: 'AHA menor molecula; pH de trabalho 3.5-4.5. Formula PubChem: C2H4O3.'
+  source: curated
+- inci: Lactic Acid
+  canonical_name: Lactic Acid
+  synonyms: []
+  smiles: CC(C(=O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 3.5
+  - 5.0
+  incompatibilities:
+  - Retinol
+  cost_per_kg: 7.0
+  notes: 'AHA mais hidratante que o glicolico. Formula PubChem: C3H6O3.'
+  source: curated
+- inci: Mandelic Acid
+  canonical_name: Mandelic Acid
+  synonyms: []
+  smiles: C1=CC=C(C=C1)C(C(=O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 3.5
+  - 5.0
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'AHA maior, mais toleravel. Formula PubChem: C8H8O3.'
+  source: curated
+- inci: Malic Acid
+  canonical_name: Malic Acid
+  synonyms: []
+  smiles: C(C(C(=O)O)O)C(=O)O
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C4H6O5.'
+  source: curated
+- inci: Tartaric Acid
+  canonical_name: Tartaric Acid
+  synonyms: []
+  smiles: C(C(C(=O)O)O)(C(=O)O)O
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C4H6O6.'
+  source: curated
+- inci: Citric Acid
+  canonical_name: Citric Acid
+  synonyms:
+  - 2-Hydroxy-1,2,3-propanetricarboxylic acid
+  smiles: C(C(=O)O)C(CC(=O)O)(C(=O)O)O
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 2.0
+  notes: 'Tambem ajustador de pH. Formula PubChem: C6H8O7.'
+  source: curated
+- inci: Salicylic Acid
+  canonical_name: Salicylic Acid
+  synonyms:
+  - BHA
+  - Acido salicilico
+  smiles: C1=CC=C(C(=C1)C(=O)O)O
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 2
+  ph_stability_range:
+  - 3.0
+  - 4.5
+  incompatibilities:
+  - Retinol
+  cost_per_kg: 10.0
+  notes: 'BHA lipofilico; max 2% leave-on (EU). Formula PubChem: C7H6O3.'
+  source: curated
+- inci: Azelaic Acid
+  canonical_name: Azelaic Acid
+  synonyms: []
+  smiles: C(CCCC(=O)O)CCCC(=O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 4.0
+  - 6.0
+  incompatibilities: []
+  cost_per_kg: 25.0
+  notes: 'Formula PubChem: C9H16O4.'
+  source: curated
+- inci: Sebacic Acid
+  canonical_name: Sebacic Acid
+  synonyms: []
+  smiles: C(CCCCC(=O)O)CCCC(=O)O
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C10H18O4.'
+  source: curated
+- inci: Tranexamic Acid
+  canonical_name: Tranexamic Acid
+  synonyms: []
+  smiles: C1CC(CCC1CN)C(=O)O
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 3
+  ph_stability_range:
+  - 4.0
+  - 7.0
+  incompatibilities: []
+  cost_per_kg: 40.0
+  notes: 'Manchas: mecanismo anti-plasmina. Formula PubChem: C8H15NO2.'
+  source: curated
+- inci: Kojic Acid
+  canonical_name: Kojic Acid
+  synonyms: []
+  smiles: C1=C(OC=C(C1=O)O)CO
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 2
+  ph_stability_range:
+  - 4.0
+  - 6.0
+  incompatibilities: []
+  cost_per_kg: 60.0
+  notes: 'Instavel ao calor e luz. Formula PubChem: C6H6O4.'
+  source: curated
+- inci: Ferulic Acid
+  canonical_name: Ferulic Acid
+  synonyms: []
+  smiles: COC1=C(C=CC(=C1)C=CC(=O)O)O
+  category: antioxidant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 1
+  ph_stability_range:
+  - 3.0
+  - 4.5
+  incompatibilities: []
+  cost_per_kg: 80.0
+  notes: 'Estabiliza vitamina C. Formula PubChem: C10H10O4.'
+  source: curated
+- inci: Phytic Acid
+  canonical_name: Phytic Acid
+  synonyms: []
+  smiles: C1(C(C(C(C(C1OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 30.0
+  notes: 'Quelante e clareador suave. Formula PubChem: C6H18O24P6.'
+  source: curated
+- inci: Gluconolactone
+  canonical_name: Gluconolactone
+  synonyms:
+  - PHA
+  smiles: C(C1C(C(C(C(=O)O1)O)O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 3.5
+  - 5.5
+  incompatibilities: []
+  cost_per_kg: 18.0
+  notes: 'PHA: exfoliacao mais toleravel. Formula PubChem: C6H10O6.'
+  source: curated
+- inci: Lactobionic Acid
+  canonical_name: Lactobionic Acid
+  synonyms:
+  - PHA
+  smiles: C(C1C(C(C(C(O1)OC(C(CO)O)C(C(C(=O)O)O)O)O)O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 8
+  ph_stability_range:
+  - 3.5
+  - 5.5
+  incompatibilities: []
+  cost_per_kg: 35.0
+  notes: 'Formula PubChem: C12H22O12.'
+  source: curated
+- inci: Benzoic Acid
+  canonical_name: Benzoic Acid
+  synonyms: []
+  smiles: C1=CC=C(C=C1)C(=O)O
+  category: preservative
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 0.5
+  ph_stability_range:
+  - 2.5
+  - 5.0
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Conservante acidodependente. Formula PubChem: C7H6O2.'
+  source: curated
+- inci: Sorbic Acid
+  canonical_name: Sorbic Acid
+  synonyms: []
+  smiles: CC=CC=CC(=O)O
+  category: preservative
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.6
+  ph_stability_range:
+  - 4.0
+  - 6.5
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C6H8O2.'
+  source: curated
+- inci: Dehydroacetic Acid
+  canonical_name: Dehydroacetic Acid
+  synonyms: []
+  smiles: CC1=CC(=O)C(C(=O)O1)C(=O)C
+  category: preservative
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.6
+  ph_stability_range:
+  - 4.0
+  - 6.5
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C8H8O4.'
+  source: curated
+- inci: Niacinamide
+  canonical_name: Niacinamide
+  synonyms:
+  - Nicotinamide
+  - Vitamina B3
+  smiles: C1=CC(=CN=C1)C(=O)N
+  category: active
+  typical_use_pct_min: 2
+  typical_use_pct_max: 10
+  ph_stability_range:
+  - 5.0
+  - 7.5
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'pH neutro; >10% nao adiciona beneficio comprovado. Formula PubChem: C6H6N2O.'
+  source: curated
+- inci: Ascorbic Acid
+  canonical_name: Ascorbic Acid
+  synonyms:
+  - Vitamina C pura
+  - L-Ascorbic Acid
+  smiles: C(C(C1C(=C(C(=O)O1)O)O)O)O
+  category: antioxidant
+  typical_use_pct_min: 5
+  typical_use_pct_max: 20
+  ph_stability_range:
+  - 3.0
+  - 3.8
+  incompatibilities:
+  - Retinol
+  - Benzoyl Peroxide
+  cost_per_kg: 30.0
+  notes: 'Instavel; exige pH baixo e embalagem opaca. Formula PubChem: C6H8O6.'
+  source: curated
+- inci: Sodium Ascorbyl Phosphate
+  canonical_name: Sodium Ascorbyl Phosphate
+  synonyms:
+  - SAP
+  smiles: C(C(C1C(=C(C(=O)O1)OP(=O)([O-])[O-])[O-])O)O.[Na+].[Na+].[Na+]
+  category: antioxidant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range:
+  - 5.5
+  - 7.5
+  incompatibilities: []
+  cost_per_kg: 45.0
+  notes: 'Derivado estavel de vit C. Formula PubChem: C6H6Na3O9P.'
+  source: curated
+- inci: Ascorbyl Glucoside
+  canonical_name: Ascorbyl Glucoside
+  synonyms:
+  - AA-2G
+  smiles: C(C1C(C(C(C(O1)OC2=C(C(OC2=O)C(CO)O)O)O)O)O)O
+  category: antioxidant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range:
+  - 5.0
+  - 8.0
+  incompatibilities: []
+  cost_per_kg: 50.0
+  notes: 'Formula PubChem: C12H18O11.'
+  source: curated
+- inci: Ascorbyl Tetraisopalmitate
+  canonical_name: Ascorbyl Tetraisopalmitate
+  synonyms:
+  - Tetrahexyldecyl Ascorbate
+  - VC-IP
+  smiles: CCCCCCCCC(CCCCCC)C(=O)OCC(C1C(=C(C(=O)O1)OC(=O)C(CCCCCC)CCCCCCCC)OC(=O)C(CCCCCC)CCCCCCCC)OC(=O)C(CCCCCC)CCCCCCCC
+  category: antioxidant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 120.0
+  notes: 'Lipofilico, pH neutro. Formula PubChem: C70H128O10.'
+  source: curated
+- inci: Retinol
+  canonical_name: Retinol
+  synonyms:
+  - Vitamina A
+  smiles: CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 1
+  ph_stability_range:
+  - 5.0
+  - 7.0
+  incompatibilities:
+  - Glycolic Acid
+  - Salicylic Acid
+  - Benzoyl Peroxide
+  - Ascorbic Acid
+  cost_per_kg: 200.0
+  notes: 'Sensivel a luz; introducao gradual. Formula PubChem: C20H30O.'
+  source: curated
+- inci: Retinal
+  canonical_name: Retinal
+  synonyms:
+  - Retinaldehyde
+  smiles: CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC=O)C)C
+  category: active
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 0.1
+  ph_stability_range:
+  - 5.0
+  - 7.0
+  incompatibilities:
+  - Benzoyl Peroxide
+  cost_per_kg: 400.0
+  notes: 'Formula PubChem: C20H28O.'
+  source: curated
+- inci: Retinyl Palmitate
+  canonical_name: Retinyl Palmitate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCC(=O)OCC=C(C)C=CC=C(C)C=CC1=C(CCCC1(C)C)C
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 60.0
+  notes: 'Derivado mais suave e menos potente. Formula PubChem: C36H60O2.'
+  source: curated
+- inci: Retinyl Acetate
+  canonical_name: Retinyl Acetate
+  synonyms: []
+  smiles: CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCOC(=O)C)C)C
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 60.0
+  notes: 'Formula PubChem: C22H32O2.'
+  source: curated
+- inci: Hydroxypinacolone Retinoate
+  canonical_name: Hydroxypinacolone Retinoate
+  synonyms:
+  - HPR
+  - Granactive Retinoid
+  smiles: CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)OCC(=O)C(C)(C)C)C)C
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 350.0
+  notes: 'Formula PubChem: C26H38O3.'
+  source: curated
+- inci: Tocopherol
+  canonical_name: Tocopherol
+  synonyms:
+  - Vitamina E
+  smiles: CC1=C(C=C2CCC(OC2=C1C)(C)CCCC(C)CCCC(C)CCCC(C)C)O
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 45.0
+  notes: 'Formula PubChem: C28H48O2.'
+  source: curated
+- inci: Tocopheryl Acetate
+  canonical_name: Tocopheryl Acetate
+  synonyms: []
+  smiles: CC1=C(C(=C(C2=C1OC(CC2)(C)CCCC(C)CCCC(C)CCCC(C)C)C)OC(=O)C)C
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 35.0
+  notes: 'Formula PubChem: C31H52O3.'
+  source: curated
+- inci: Tocopheryl Succinate
+  canonical_name: Tocopheryl Succinate
+  synonyms: []
+  smiles: CC1=C(C(=C(C2=C1OC(CC2)(C)CCCC(C)CCCC(C)CCCC(C)C)C)OC(=O)CCC(=O)O)C
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 55.0
+  notes: 'Formula PubChem: C33H54O5.'
+  source: curated
+- inci: Resveratrol
+  canonical_name: Resveratrol
+  synonyms: []
+  smiles: C1=CC(=CC=C1C=CC2=CC(=CC(=C2)O)O)O
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 150.0
+  notes: 'Formula PubChem: C14H12O3.'
+  source: curated
+- inci: Phloretin
+  canonical_name: Phloretin
+  synonyms: []
+  smiles: C1=CC(=CC=C1CCC(=O)C2=C(C=C(C=C2O)O)O)O
+  category: antioxidant
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 2
+  ph_stability_range:
+  - 3.0
+  - 5.0
+  incompatibilities: []
+  cost_per_kg: 200.0
+  notes: 'Formula PubChem: C15H14O5.'
+  source: curated
+- inci: Bakuchiol
+  canonical_name: Bakuchiol
+  synonyms: []
+  smiles: CC(=CCCC(C)(C=C)C=CC1=CC=C(C=C1)O)C
+  category: active
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 1.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 400.0
+  notes: 'Alternativa retinol-like de origem vegetal. Formula PubChem: C18H24O.'
+  source: curated
+- inci: Caffeine
+  canonical_name: Caffeine
+  synonyms: []
+  smiles: CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Formula PubChem: C8H10N4O2.'
+  source: curated
+- inci: Ubiquinone
+  canonical_name: Ubiquinone
+  synonyms:
+  - Coenzyme Q10
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 300.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Allantoin
+  canonical_name: Allantoin
+  synonyms: []
+  smiles: C1(C(=O)NC(=O)N1)NC(=O)N
+  category: active
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Soothing. Formula PubChem: C4H6N4O3.'
+  source: curated
+- inci: Bisabolol
+  canonical_name: Bisabolol
+  synonyms:
+  - alpha-Bisabolol
+  smiles: CC1=CCC(CC1)C(C)(CCC=C(C)C)O
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 90.0
+  notes: 'Formula PubChem: C15H26O.'
+  source: curated
+- inci: Arbutin
+  canonical_name: Arbutin
+  synonyms:
+  - beta-Arbutin
+  smiles: C1=CC(=CC=C1O)OC2C(C(C(C(O2)CO)O)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 2
+  ph_stability_range:
+  - 5.0
+  - 7.0
+  incompatibilities: []
+  cost_per_kg: 90.0
+  notes: 'Limite UE 2% para rosto. Formula PubChem: C12H16O7.'
+  source: curated
+- inci: Deoxyarbutin
+  canonical_name: Deoxyarbutin
+  synonyms: []
+  smiles: C1CCOC(C1)OC2=CC=C(C=C2)O
+  category: active
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 500.0
+  notes: 'Formula PubChem: C11H14O3.'
+  source: curated
+- inci: Glabridin
+  canonical_name: Glabridin
+  synonyms: []
+  smiles: CC1(C=CC2=C(O1)C=CC3=C2OCC(C3)C4=C(C=C(C=C4)O)O)C
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 800.0
+  notes: 'De licorice. Formula PubChem: C20H20O4.'
+  source: curated
+- inci: Asiaticoside
+  canonical_name: Asiaticoside
+  synonyms: []
+  smiles: CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)CO)O)O)C)C)C2C1C)C)C(=O)OC6C(C(C(C(O6)COC7C(C(C(C(O7)CO)OC8C(C(C(C(O8)C)O)O)O)O)O)O)O)O
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 250.0
+  notes: 'De Centella asiatica. Formula PubChem: C48H78O19.'
+  source: curated
+- inci: Madecassoside
+  canonical_name: Madecassoside
+  synonyms: []
+  smiles: CC1CCC2(CCC3(C(=CCC4C3(CC(C5C4(CC(C(C5(C)CO)O)O)C)O)C)C2C1C)C)C(=O)OC6C(C(C(C(O6)COC7C(C(C(C(O7)CO)OC8C(C(C(C(O8)C)O)O)O)O)O)O)O)O
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 300.0
+  notes: 'Formula PubChem: C48H78O20.'
+  source: curated
+- inci: Ergothioneine
+  canonical_name: Ergothioneine
+  synonyms: []
+  smiles: C[N+](C)(C)C(CC1=CNC(=S)N1)C(=O)[O-]
+  category: antioxidant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 600.0
+  notes: 'Formula PubChem: C9H15N3O2S.'
+  source: curated
+- inci: Adenosine
+  canonical_name: Adenosine
+  synonyms: []
+  smiles: C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 120.0
+  notes: 'Formula PubChem: C10H13N5O4.'
+  source: curated
+- inci: N-Acetyl Glucosamine
+  canonical_name: N-Acetyl Glucosamine
+  synonyms: []
+  smiles: CC(=O)NC1C(C(C(OC1O)CO)O)O
+  category: active
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 40.0
+  notes: 'Formula PubChem: C8H15NO6.'
+  source: curated
+- inci: Trehalose
+  canonical_name: Trehalose
+  synonyms: []
+  smiles: C(C1C(C(C(C(O1)OC2C(C(C(C(O2)CO)O)O)O)O)O)O)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C12H22O11.'
+  source: curated
+- inci: Mannitol
+  canonical_name: Mannitol
+  synonyms: []
+  smiles: C(C(C(C(C(CO)O)O)O)O)O
+  category: humectant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Formula PubChem: C6H14O6.'
+  source: curated
+- inci: Sodium PCA
+  canonical_name: Sodium PCA
+  synonyms: []
+  smiles: C1CC(=O)NC1C(=O)[O-].[Na+]
+  category: humectant
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Formula PubChem: C5H6NNaO3.'
+  source: curated
+- inci: PCA
+  canonical_name: PCA
+  synonyms:
+  - Pyrrolidone Carboxylic Acid
+  smiles: C1CC(=O)NC1C(=O)O
+  category: humectant
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 18.0
+  notes: 'Formula PubChem: C5H7NO3.'
+  source: curated
+- inci: Cholesterol
+  canonical_name: Cholesterol
+  synonyms: []
+  smiles: CC(C)CCCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C
+  category: emollient
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 60.0
+  notes: 'Componente dos lipidos da barreira. Formula PubChem: C27H46O.'
+  source: curated
+- inci: Phytosphingosine
+  canonical_name: Phytosphingosine
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCC(C(C(CO)N)O)O
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 500.0
+  notes: 'Formula PubChem: C18H39NO3.'
+  source: curated
+- inci: Sphingosine
+  canonical_name: Sphingosine
+  synonyms: []
+  smiles: CCCCCCCCCCCCCC=CC(C(CO)N)O
+  category: active
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 0.2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 1200.0
+  notes: 'Formula PubChem: C18H37NO2.'
+  source: curated
+- inci: Glycine
+  canonical_name: Glycine
+  synonyms: []
+  smiles: C(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C2H5NO2.'
+  source: curated
+- inci: Alanine
+  canonical_name: Alanine
+  synonyms: []
+  smiles: CC(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C3H7NO2.'
+  source: curated
+- inci: Arginine
+  canonical_name: Arginine
+  synonyms:
+  - L-Arginine
+  smiles: C(CC(C(=O)O)N)CN=C(N)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Tambem ajusta pH. Formula PubChem: C6H14N4O2.'
+  source: curated
+- inci: Serine
+  canonical_name: Serine
+  synonyms: []
+  smiles: C(C(C(=O)O)N)O
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C3H7NO3.'
+  source: curated
+- inci: Threonine
+  canonical_name: Threonine
+  synonyms: []
+  smiles: CC(C(C(=O)O)N)O
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C4H9NO3.'
+  source: curated
+- inci: Valine
+  canonical_name: Valine
+  synonyms: []
+  smiles: CC(C)C(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 14.0
+  notes: 'Formula PubChem: C5H11NO2.'
+  source: curated
+- inci: Proline
+  canonical_name: Proline
+  synonyms: []
+  smiles: C1CC(NC1)C(=O)O
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C5H9NO2.'
+  source: curated
+- inci: Isoleucine
+  canonical_name: Isoleucine
+  synonyms: []
+  smiles: CCC(C)C(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 16.0
+  notes: 'Formula PubChem: C6H13NO2.'
+  source: curated
+- inci: Leucine
+  canonical_name: Leucine
+  synonyms: []
+  smiles: CC(C)CC(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 16.0
+  notes: 'Formula PubChem: C6H13NO2.'
+  source: curated
+- inci: Histidine
+  canonical_name: Histidine
+  synonyms: []
+  smiles: C1=C(NC=N1)CC(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Formula PubChem: C6H9N3O2.'
+  source: curated
+- inci: Phenylalanine
+  canonical_name: Phenylalanine
+  synonyms: []
+  smiles: C1=CC=C(C=C1)CC(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 18.0
+  notes: 'Formula PubChem: C9H11NO2.'
+  source: curated
+- inci: Aspartic Acid
+  canonical_name: Aspartic Acid
+  synonyms: []
+  smiles: C(C(C(=O)O)N)C(=O)O
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Formula PubChem: C4H7NO4.'
+  source: curated
+- inci: Glutamic Acid
+  canonical_name: Glutamic Acid
+  synonyms: []
+  smiles: C(CC(=O)O)C(C(=O)O)N
+  category: humectant
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 11.0
+  notes: 'Formula PubChem: C5H9NO4.'
+  source: curated
+- inci: Phenoxyethanol
+  canonical_name: Phenoxyethanol
+  synonyms: []
+  smiles: C1=CC=C(C=C1)OCCO
+  category: preservative
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Max 1% (recomendacao SCCS). Formula PubChem: C8H10O2.'
+  source: curated
+- inci: Benzyl Alcohol
+  canonical_name: Benzyl Alcohol
+  synonyms: []
+  smiles: C1=CC=C(C=C1)CO
+  category: preservative
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Alergeno rotulado se >0.001% leave-on. Formula PubChem: C7H8O.'
+  source: curated
+- inci: Ethylhexylglycerin
+  canonical_name: Ethylhexylglycerin
+  synonyms: []
+  smiles: CCCCC(CC)COCC(CO)O
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Boost de conservacao. Formula PubChem: C11H24O3.'
+  source: curated
+- inci: Sodium Benzoate
+  canonical_name: Sodium Benzoate
+  synonyms: []
+  smiles: C1=CC=C(C=C1)C(=O)[O-].[Na+]
+  category: preservative
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 0.8
+  ph_stability_range:
+  - 3.0
+  - 5.5
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Formula PubChem: C7H5NaO2.'
+  source: curated
+- inci: Potassium Sorbate
+  canonical_name: Potassium Sorbate
+  synonyms: []
+  smiles: CC=CC=CC(=O)[O-].[K+]
+  category: preservative
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.6
+  ph_stability_range:
+  - 4.0
+  - 6.5
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: 'Formula PubChem: C6H7KO2.'
+  source: curated
+- inci: Sodium Dehydroacetate
+  canonical_name: Sodium Dehydroacetate
+  synonyms: []
+  smiles: CC1=CC(=O)[C-](C(=O)O1)C(=O)C.[Na+]
+  category: preservative
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range:
+  - 4.0
+  - 7.0
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Formula PubChem: C8H7NaO4.'
+  source: curated
+- inci: Disodium EDTA
+  canonical_name: Disodium EDTA
+  synonyms: []
+  smiles: C(CN(CC(=O)[O-])CC(=O)[O-])N(CC(=O)O)CC(=O)O.[Na+].[Na+]
+  category: thickener
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Quelante. Formula PubChem: C10H14N2Na2O8.'
+  source: curated
+- inci: Tetrasodium EDTA
+  canonical_name: Tetrasodium EDTA
+  synonyms: []
+  smiles: C(CN(CC(=O)[O-])CC(=O)[O-])N(CC(=O)[O-])CC(=O)[O-].[Na+].[Na+].[Na+].[Na+]
+  category: thickener
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Quelante. Formula PubChem: C10H12N2Na4O8.'
+  source: curated
+- inci: Sodium Phytate
+  canonical_name: Sodium Phytate
+  synonyms: []
+  smiles: '[H+].[H+].[H+].C1(C(C(C(C(C1OP(=O)([O-])[O-])OP(=O)([O-])[O-])OP(=O)([O-])[O-])OP(=O)([O-])[O-])OP(=O)([O-])[O-])OP(=O)([O-])[O-].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+]'
+  category: thickener
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 25.0
+  notes: 'Quelante vegetal. Formula PubChem: C6H9Na9O24P6.'
+  source: curated
+- inci: Methylparaben
+  canonical_name: Methylparaben
+  synonyms: []
+  smiles: COC(=O)C1=CC=C(C=C1)O
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.4
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C8H8O3.'
+  source: curated
+- inci: Ethylparaben
+  canonical_name: Ethylparaben
+  synonyms: []
+  smiles: CCOC(=O)C1=CC=C(C=C1)O
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.4
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C9H10O3.'
+  source: curated
+- inci: Propylparaben
+  canonical_name: Propylparaben
+  synonyms: []
+  smiles: CCCOC(=O)C1=CC=C(C=C1)O
+  category: preservative
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.14
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Limite UE 0.14% (soma propil+butil). Formula PubChem: C10H12O3.'
+  source: curated
+- inci: Butylparaben
+  canonical_name: Butylparaben
+  synonyms: []
+  smiles: CCCCOC(=O)C1=CC=C(C=C1)O
+  category: preservative
+  typical_use_pct_min: 0.02
+  typical_use_pct_max: 0.05
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Restrito na UE. Formula PubChem: C11H14O3.'
+  source: curated
+- inci: Imidazolidinyl Urea
+  canonical_name: Imidazolidinyl Urea
+  synonyms: []
+  smiles: C(NC(=O)NC1C(=O)NC(=O)N1CO)NC(=O)NC2C(=O)NC(=O)N2CO
+  category: preservative
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 0.6
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 7.0
+  notes: 'Doador de formaldeido. Formula PubChem: C11H16N8O8.'
+  source: curated
+- inci: DMDM Hydantoin
+  canonical_name: DMDM Hydantoin
+  synonyms: []
+  smiles: CC1(C(=O)N(C(=O)N1CO)CO)C
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.6
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Doador de formaldeido. Formula PubChem: C7H12N2O4.'
+  source: curated
+- inci: Methylisothiazolinone
+  canonical_name: Methylisothiazolinone
+  synonyms:
+  - MIT
+  smiles: CN1C(=O)C=CS1
+  category: preservative
+  typical_use_pct_min: 0.0003
+  typical_use_pct_max: 0.01
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 40.0
+  notes: 'Proibido em leave-on na UE. Formula PubChem: C4H5NOS.'
+  source: curated
+- inci: Chlorphenesin
+  canonical_name: Chlorphenesin
+  synonyms: []
+  smiles: C1=CC(=CC=C1OCC(CO)O)Cl
+  category: preservative
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 0.4
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C9H11ClO3.'
+  source: curated
+- inci: Triclosan
+  canonical_name: Triclosan
+  synonyms: []
+  smiles: C1=CC(=C(C=C1Cl)O)OC2=C(C=C(C=C2)Cl)Cl
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 0.3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 30.0
+  notes: 'Max 0.3% (EU); uso restrito. Formula PubChem: C12H7Cl3O2.'
+  source: curated
+- inci: Sodium Hydroxide
+  canonical_name: Sodium Hydroxide
+  synonyms:
+  - Soda caustica
+  smiles: '[OH-].[Na+]'
+  category: other
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 1.0
+  notes: 'Ajustador de pH. Formula PubChem: HNaO.'
+  source: curated
+- inci: Potassium Hydroxide
+  canonical_name: Potassium Hydroxide
+  synonyms: []
+  smiles: '[OH-].[K+]'
+  category: other
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 1.5
+  notes: 'Formula PubChem: HKO.'
+  source: curated
+- inci: Triethanolamine
+  canonical_name: Triethanolamine
+  synonyms:
+  - TEA
+  smiles: C(CO)N(CCO)CCO
+  category: other
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Formula PubChem: C6H15NO3.'
+  source: curated
+- inci: Aminomethyl Propanol
+  canonical_name: Aminomethyl Propanol
+  synonyms:
+  - AMP
+  smiles: CC(C)(CO)N
+  category: other
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C4H11NO.'
+  source: curated
+- inci: Tromethamine
+  canonical_name: Tromethamine
+  synonyms:
+  - Tris
+  - TRIS
+  smiles: C(C(CO)(CO)N)O
+  category: other
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C4H11NO3.'
+  source: curated
+- inci: Sodium Citrate
+  canonical_name: Sodium Citrate
+  synonyms: []
+  smiles: C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O.[Na+].[Na+].[Na+]
+  category: other
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Formula PubChem: C6H5Na3O7.'
+  source: curated
+- inci: Ethylhexyl Methoxycinnamate
+  canonical_name: Ethylhexyl Methoxycinnamate
+  synonyms:
+  - Octinoxate
+  - OMC
+  smiles: CCCCC(CC)COC(=O)C=CC1=CC=C(C=C1)OC
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Filtro UVB. Formula PubChem: C18H26O3.'
+  source: curated
+- inci: Ethylhexyl Salicylate
+  canonical_name: Ethylhexyl Salicylate
+  synonyms:
+  - Octisalate
+  smiles: CCCCCCCCOC(=O)C1=CC=CC=C1O
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C15H22O3.'
+  source: curated
+- inci: Homosalate
+  canonical_name: Homosalate
+  synonyms: []
+  smiles: CC1CC(CC(C1)(C)C)OC(=O)C2=CC=CC=C2O
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 7.34
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 14.0
+  notes: 'Limite UE 7.34%. Formula PubChem: C16H22O3.'
+  source: curated
+- inci: Butyl Methoxydibenzoylmethane
+  canonical_name: Butyl Methoxydibenzoylmethane
+  synonyms:
+  - Avobenzone
+  smiles: CC(C)(C)C1=CC=C(C=C1)C(=O)CC(=O)C2=CC=C(C=C2)OC
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities:
+  - Titanium Dioxide
+  cost_per_kg: 40.0
+  notes: 'Filtro UVA; instavel com metais. Formula PubChem: C20H22O3.'
+  source: curated
+- inci: Octocrylene
+  canonical_name: Octocrylene
+  synonyms: []
+  smiles: CCCCC(CC)COC(=O)C(=C(C1=CC=CC=C1)C2=CC=CC=C2)C#N
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 25.0
+  notes: 'Estabiliza avobenzone. Formula PubChem: C24H27NO2.'
+  source: curated
+- inci: Benzophenone-3
+  canonical_name: Benzophenone-3
+  synonyms:
+  - Oxybenzone
+  smiles: COC1=CC(=C(C=C1)C(=O)C2=CC=CC=C2)O
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 6
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Restrito em alguns mercados. Formula PubChem: C14H12O3.'
+  source: curated
+- inci: Phenylbenzimidazole Sulfonic Acid
+  canonical_name: Phenylbenzimidazole Sulfonic Acid
+  synonyms:
+  - Ensulizole
+  smiles: C1=CC=C(C=C1)C2=NC3=C(N2)C=C(C=C3)S(=O)(=O)O
+  category: uv_filter
+  typical_use_pct_min: 1
+  typical_use_pct_max: 8
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 30.0
+  notes: 'Filtro UVB hidrossoluvel. Formula PubChem: C13H10N2O3S.'
+  source: curated
+- inci: Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine
+  canonical_name: Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine
+  synonyms:
+  - Tinosorb S
+  - BEMT
+  smiles: CCCCC(CC)COC1=CC(=C(C=C1)C2=NC(=NC(=N2)C3=CC=C(C=C3)OC)C4=C(C=C(C=C4)OCC(CC)CCCC)O)O
+  category: uv_filter
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 120.0
+  notes: 'Filtro amplo espectro moderno. Formula PubChem: C38H49N3O5.'
+  source: curated
+- inci: Diethylamino Hydroxybenzoyl Hexyl Benzoate
+  canonical_name: Diethylamino Hydroxybenzoyl Hexyl Benzoate
+  synonyms:
+  - Uvinul A Plus
+  smiles: CCCCCCOC(=O)C1=CC=CC=C1C(=O)C2=C(C(=CC=C2)N(CC)CC)O
+  category: uv_filter
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 90.0
+  notes: 'Filtro UVA. Formula PubChem: C24H31NO4.'
+  source: curated
+- inci: Ethylhexyl Triazone
+  canonical_name: Ethylhexyl Triazone
+  synonyms:
+  - Uvinul T150
+  smiles: CCCCC(CC)COC(=O)C1=CC=C(C=C1)NC2=NC(=NC(=N2)NC3=CC=C(C=C3)C(=O)OCC(CC)CCCC)NC4=CC=C(C=C4)C(=O)OCC(CC)CCCC
+  category: uv_filter
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 80.0
+  notes: 'Filtro UVB potente. Formula PubChem: C48H66N6O6.'
+  source: curated
+- inci: Sodium Lauryl Sulfate
+  canonical_name: Sodium Lauryl Sulfate
+  synonyms:
+  - SLS
+  smiles: CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]
+  category: surfactant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 3.0
+  notes: 'Anionico forte; potencial irritante. Formula PubChem: C12H25NaO4S.'
+  source: curated
+- inci: Cocamidopropyl Betaine
+  canonical_name: Cocamidopropyl Betaine
+  synonyms:
+  - CAPB
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: Anfonico, suaviza SLS.
+  source: mixture_or_polymer
+- inci: Decyl Glucoside
+  canonical_name: Decyl Glucoside
+  synonyms: []
+  smiles: CCCCCCCCCCOC1C(C(C(C(O1)CO)O)O)O
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Nao-ionico suave. Formula PubChem: C16H32O6.'
+  source: curated
+- inci: Coco-Glucoside
+  canonical_name: Coco-Glucoside
+  synonyms: []
+  smiles: CCCCCCCCCCCCOC1C(C(C(C(O1)CO)O)O)O
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C18H36O6.'
+  source: curated
+- inci: Lauryl Glucoside
+  canonical_name: Lauryl Glucoside
+  synonyms: []
+  smiles: CCCCCCCCCCCCOC1C(C(C(C(O1)CO)O)O)O
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 15
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C18H36O6.'
+  source: curated
+- inci: Sodium Cocoyl Isethionate
+  canonical_name: Sodium Cocoyl Isethionate
+  synonyms:
+  - SCI
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 2
+  typical_use_pct_max: 30
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Sodium Lauroyl Sarcosinate
+  canonical_name: Sodium Lauroyl Sarcosinate
+  synonyms: []
+  smiles: CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+]
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C15H28NNaO3.'
+  source: curated
+- inci: Sodium Lauroyl Glutamate
+  canonical_name: Sodium Lauroyl Glutamate
+  synonyms: []
+  smiles: CCCCCCCCCCCC(=O)NC(CCC(=O)O)C(=O)[O-].[Na+]
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Aminoacido, suave. Formula PubChem: C17H30NNaO5.'
+  source: curated
+- inci: Disodium Laureth Sulfosuccinate
+  canonical_name: Disodium Laureth Sulfosuccinate
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 7.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Lauramine Oxide
+  canonical_name: Lauramine Oxide
+  synonyms:
+  - Cocamidopropylamine Oxide
+  smiles: CCCCCCCCCCCC[N+](C)(C)[O-]
+  category: surfactant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 8
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C14H31NO.'
+  source: curated
+- inci: Cetyl Alcohol
+  canonical_name: Cetyl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 6
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Alcool graxo: nao resseca. Formula PubChem: C16H34O.'
+  source: curated
+- inci: Stearyl Alcohol
+  canonical_name: Stearyl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 6
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C18H38O.'
+  source: curated
+- inci: Behenyl Alcohol
+  canonical_name: Behenyl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C22H46O.'
+  source: curated
+- inci: Lauryl Alcohol
+  canonical_name: Lauryl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C12H26O.'
+  source: curated
+- inci: Myristyl Alcohol
+  canonical_name: Myristyl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 4
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C14H30O.'
+  source: curated
+- inci: Arachidyl Alcohol
+  canonical_name: Arachidyl Alcohol
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCCCCCO
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C20H42O.'
+  source: curated
+- inci: Glyceryl Stearate
+  canonical_name: Glyceryl Stearate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCCC(=O)O.C(C(CO)O)O
+  category: emulsifier
+  typical_use_pct_min: 1
+  typical_use_pct_max: 8
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Emulsionante nao-ionico. Formula PubChem: C21H44O5.'
+  source: curated
+- inci: Glyceryl Oleate
+  canonical_name: Glyceryl Oleate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 4
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Cetyl Palmitate
+  canonical_name: Cetyl Palmitate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCCCC
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C32H64O2.'
+  source: curated
+- inci: Myristyl Myristate
+  canonical_name: Myristyl Myristate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCC
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 9.0
+  notes: 'Formula PubChem: C28H56O2.'
+  source: curated
+- inci: Isopropyl Myristate
+  canonical_name: Isopropyl Myristate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCC(=O)OC(C)C
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C17H34O2.'
+  source: curated
+- inci: Isopropyl Palmitate
+  canonical_name: Isopropyl Palmitate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCC(=O)OC(C)C
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 6.0
+  notes: 'Formula PubChem: C19H38O2.'
+  source: curated
+- inci: Cetearyl Ethylhexanoate
+  canonical_name: Cetearyl Ethylhexanoate
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCOC(=O)C(CC)CCCC
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C24H48O2.'
+  source: curated
+- inci: Stearic Acid
+  canonical_name: Stearic Acid
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCCCC(=O)O
+  category: emulsifier
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 8
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: 'Formula PubChem: C18H36O2.'
+  source: curated
+- inci: Palmitic Acid
+  canonical_name: Palmitic Acid
+  synonyms: []
+  smiles: CCCCCCCCCCCCCCCC(=O)O
+  category: emulsifier
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 4.0
+  notes: 'Formula PubChem: C16H32O2.'
+  source: curated
+- inci: Myristic Acid
+  canonical_name: Myristic Acid
+  synonyms: []
+  smiles: CCCCCCCCCCCCCC(=O)O
+  category: surfactant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C14H28O2.'
+  source: curated
+- inci: Lauric Acid
+  canonical_name: Lauric Acid
+  synonyms: []
+  smiles: CCCCCCCCCCCC(=O)O
+  category: surfactant
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C12H24O2.'
+  source: curated
+- inci: Oleic Acid
+  canonical_name: Oleic Acid
+  synonyms: []
+  smiles: CCCCCCCCC=CCCCCCCCC(=O)O
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 5.0
+  notes: 'Formula PubChem: C18H34O2.'
+  source: curated
+- inci: Linoleic Acid
+  canonical_name: Linoleic Acid
+  synonyms: []
+  smiles: CCCCCC=CCC=CCCCCCCCC(=O)O
+  category: emollient
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 8.0
+  notes: 'Formula PubChem: C18H32O2.'
+  source: curated
+- inci: Squalane
+  canonical_name: Squalane
+  synonyms: []
+  smiles: CC(C)CCCC(C)CCCC(C)CCCCC(C)CCCC(C)CCCC(C)C
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 20
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 30.0
+  notes: 'Emoliente oclusivo leve. Formula PubChem: C30H62. Aproximacao de literatura.'
+  source: curated
+  hsp:
+    d: 16.0
+    p: 0.5
+    h: 2.0
+- inci: Squalene
+  canonical_name: Squalene
+  synonyms: []
+  smiles: CC(=CCCC(=CCCC(=CCCC=C(C)CCC=C(C)CCC=C(C)C)C)C)C
+  category: emollient
+  typical_use_pct_min: 0.5
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 40.0
+  notes: 'Versao insaturada, menos estavel. Formula PubChem: C30H50.'
+  source: curated
+- inci: Isododecane
+  canonical_name: Isododecane
+  synonyms: []
+  smiles: CCCCCCCCCC(C)C
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 30
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Volatil. Formula PubChem: C12H26.'
+  source: curated
+- inci: Isohexadecane
+  canonical_name: Isohexadecane
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 20
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Cyclopentasiloxane
+  canonical_name: Cyclopentasiloxane
+  synonyms:
+  - D5
+  smiles: C[Si]1(O[Si](O[Si](O[Si](O[Si](O1)(C)C)(C)C)(C)C)(C)C)C
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 30
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Silicone volatil; restricoes ambientais. Formula PubChem: C10H30O5Si5.'
+  source: curated
+- inci: Cyclohexasiloxane
+  canonical_name: Cyclohexasiloxane
+  synonyms:
+  - D6
+  smiles: C[Si]1(O[Si](O[Si](O[Si](O[Si](O[Si](O1)(C)C)(C)C)(C)C)(C)C)(C)C)C
+  category: emollient
+  typical_use_pct_min: 1
+  typical_use_pct_max: 20
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C12H36O6Si6.'
+  source: curated
+- inci: Sorbitan Olivate
+  canonical_name: Sorbitan Olivate
+  synonyms: []
+  smiles: CCCCCCCCC=CCCCCCCCC(=O)OCC(C1C(C(CO1)O)O)O
+  category: emulsifier
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Formula PubChem: C24H44O6.'
+  source: curated
+- inci: Cetearyl Olivate
+  canonical_name: Cetearyl Olivate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 1
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: ''
+  source: mixture_or_polymer
+- inci: Zinc PCA
+  canonical_name: Zinc PCA
+  synonyms: []
+  smiles: C1CC(=O)NC1C(=O)[O-].C1CC(=O)NC1C(=O)[O-].[Zn+2]
+  category: active
+  typical_use_pct_min: 0.2
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 40.0
+  notes: 'Controle de sebo. Formula PubChem: C10H12N2O6Zn.'
+  source: curated
+- inci: Piroctone Olamine
+  canonical_name: Piroctone Olamine
+  synonyms: []
+  smiles: CC1=CC(=O)N(C(=C1)CC(C)CC(C)(C)C)O.C(CO)N
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 60.0
+  notes: 'Antidandruff. Formula PubChem: C16H30N2O3.'
+  source: curated
+- inci: Climbazole
+  canonical_name: Climbazole
+  synonyms: []
+  smiles: CC(C)(C)C(=O)C(N1C=CN=C1)OC2=CC=C(C=C2)Cl
+  category: active
+  typical_use_pct_min: 0.05
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 90.0
+  notes: 'Formula PubChem: C15H17ClN2O2.'
+  source: curated
+- inci: Zinc Pyrithione
+  canonical_name: Zinc Pyrithione
+  synonyms: []
+  smiles: C1=CC=[N+](C(=C1)[S-])[O-].C1=CC=[N+](C(=C1)[S-])[O-].[Zn+2]
+  category: preservative
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 45.0
+  notes: 'Max 1% shampoo (EU); restricoes recentes. Formula PubChem: C10H8N2O2S2Zn.'
+  source: curated
+- inci: Benzoyl Peroxide
+  canonical_name: Benzoyl Peroxide
+  synonyms: []
+  smiles: C1=CC=C(C=C1)C(=O)OOC(=O)C2=CC=CC=C2
+  category: active
+  typical_use_pct_min: 2.5
+  typical_use_pct_max: 10
+  ph_stability_range: null
+  incompatibilities:
+  - Retinol
+  - Ascorbic Acid
+  cost_per_kg: 20.0
+  notes: 'Oxidante forte; incompativel com retinoides. Formula PubChem: C14H10O4.'
+  source: curated
+- inci: Limonene
+  canonical_name: Limonene
+  synonyms: []
+  smiles: CC1=CCC(CC1)C(=C)C
+  category: fragrance
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H16.'
+  source: curated
+- inci: Linalool
+  canonical_name: Linalool
+  synonyms: []
+  smiles: CC(=CCCC(C)(C=C)O)C
+  category: fragrance
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H18O.'
+  source: curated
+- inci: Citral
+  canonical_name: Citral
+  synonyms: []
+  smiles: CC(=CCCC(=CC=O)C)C
+  category: fragrance
+  typical_use_pct_min: 0.005
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H16O.'
+  source: curated
+- inci: Geraniol
+  canonical_name: Geraniol
+  synonyms: []
+  smiles: CC(=CCCC(=CCO)C)C
+  category: fragrance
+  typical_use_pct_min: 0.005
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 15.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H18O.'
+  source: curated
+- inci: Citronellol
+  canonical_name: Citronellol
+  synonyms: []
+  smiles: CC(CCC=C(C)C)CCO
+  category: fragrance
+  typical_use_pct_min: 0.005
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 14.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H20O.'
+  source: curated
+- inci: Eugenol
+  canonical_name: Eugenol
+  synonyms: []
+  smiles: COC1=C(C=CC(=C1)CC=C)O
+  category: fragrance
+  typical_use_pct_min: 0.005
+  typical_use_pct_max: 0.5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 16.0
+  notes: 'Alergeno rotulado. Formula PubChem: C10H12O2.'
+  source: curated
+- inci: Coumarin
+  canonical_name: Coumarin
+  synonyms: []
+  smiles: C1=CC=C2C(=C1)C=CC(=O)O2
+  category: fragrance
+  typical_use_pct_min: 0.005
+  typical_use_pct_max: 0.3
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Alergeno rotulado. Formula PubChem: C9H6O2.'
+  source: curated
+- inci: Benzyl Benzoate
+  canonical_name: Benzyl Benzoate
+  synonyms: []
+  smiles: C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2
+  category: fragrance
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Alergeno rotulado. Formula PubChem: C14H12O2.'
+  source: curated
+- inci: Benzyl Salicylate
+  canonical_name: Benzyl Salicylate
+  synonyms: []
+  smiles: C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O
+  category: fragrance
+  typical_use_pct_min: 0.01
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 10.0
+  notes: 'Alergeno rotulado. Formula PubChem: C14H12O3.'
+  source: curated
+- inci: Menthol
+  canonical_name: Menthol
+  synonyms: []
+  smiles: CC1CCC(C(C1)O)C(C)C
+  category: fragrance
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 2
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Sensacao fria. Formula PubChem: C10H20O.'
+  source: curated
+- inci: Camphor
+  canonical_name: Camphor
+  synonyms: []
+  smiles: CC1(C2CCC1(C(=O)C2)C)C
+  category: fragrance
+  typical_use_pct_min: 0.1
+  typical_use_pct_max: 1
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 12.0
+  notes: 'Formula PubChem: C10H16O.'
+  source: curated
+- inci: Hydroquinone
+  canonical_name: Hydroquinone
+  synonyms: []
+  smiles: C1=CC(=CC=C1O)O
+  category: active
+  typical_use_pct_min: 0
+  typical_use_pct_max: 0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 25.0
+  notes: 'Proibido em cosmeticos (EU); uso dermatologico controlado. Formula PubChem: C6H6O2.'
+  source: curated
+- inci: Resorcinol
+  canonical_name: Resorcinol
+  synonyms: []
+  smiles: C1=CC(=CC(=C1)O)O
+  category: active
+  typical_use_pct_min: 0
+  typical_use_pct_max: 5
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: 20.0
+  notes: 'Max 5% somente em produtos capilares (EU). Formula PubChem: C6H6O2.'
+  source: curated
+- inci: Dimethicone
+  canonical_name: Dimethicone
+  synonyms:
+  - Silicone linear
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero; sem SMILES unico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Cetearyl Alcohol
+  canonical_name: Cetearyl Alcohol
+  synonyms:
+  - Alcool cetoestearilico
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de alcoois graxos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Ceteareth-20
+  canonical_name: Ceteareth-20
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado (mistura de oligomeros). Sem SMILES unico (mistura, polimero, particula ou extrato); resolva
+    via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Steareth-21
+  canonical_name: Steareth-21
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: PEG-100 Stearate
+  canonical_name: PEG-100 Stearate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polysorbate 20
+  canonical_name: Polysorbate 20
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de esteres. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Polysorbate 80
+  canonical_name: Polysorbate 80
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de esteres. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Caprylic/Capric Triglyceride
+  canonical_name: Caprylic/Capric Triglyceride
+  synonyms:
+  - Triglicerideo de cadeia media
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de triglicerideos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Mineral Oil
+  canonical_name: Mineral Oil
+  synonyms:
+  - Paraffinum Liquidum
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de hidrocarbonetos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Petrolatum
+  canonical_name: Petrolatum
+  synonyms:
+  - Vaselina
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de hidrocarbonetos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Cera Alba
+  canonical_name: Cera Alba
+  synonyms:
+  - Beeswax
+  - Cera de abelha
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura natural. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Butyrospermum Parkii Butter
+  canonical_name: Butyrospermum Parkii Butter
+  synonyms:
+  - Shea Butter
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de triglicerideos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Theobroma Cacao Seed Butter
+  canonical_name: Theobroma Cacao Seed Butter
+  synonyms:
+  - Cocoa Butter
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de triglicerideos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Cocos Nucifera Oil
+  canonical_name: Cocos Nucifera Oil
+  synonyms:
+  - Coconut Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Simmondsia Chinensis Seed Oil
+  canonical_name: Simmondsia Chinensis Seed Oil
+  synonyms:
+  - Jojoba Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Cera liquida. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Vitis Vinifera Seed Oil
+  canonical_name: Vitis Vinifera Seed Oil
+  synonyms:
+  - Grape Seed Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Prunus Amygdalus Dulcis Oil
+  canonical_name: Prunus Amygdalus Dulcis Oil
+  synonyms:
+  - Sweet Almond Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Olea Europaea Fruit Oil
+  canonical_name: Olea Europaea Fruit Oil
+  synonyms:
+  - Olive Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Argania Spinosa Kernel Oil
+  canonical_name: Argania Spinosa Kernel Oil
+  synonyms:
+  - Argan Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Persea Gratissima Oil
+  canonical_name: Persea Gratissima Oil
+  synonyms:
+  - Avocado Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Ricinus Communis Seed Oil
+  canonical_name: Ricinus Communis Seed Oil
+  synonyms:
+  - Castor Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Helianthus Annuus Seed Oil
+  canonical_name: Helianthus Annuus Seed Oil
+  synonyms:
+  - Sunflower Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Macadamia Ternifolia Seed Oil
+  canonical_name: Macadamia Ternifolia Seed Oil
+  synonyms:
+  - Macadamia Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Rosa Canina Fruit Oil
+  canonical_name: Rosa Canina Fruit Oil
+  synonyms:
+  - Rosehip Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Oenothera Biennis Oil
+  canonical_name: Oenothera Biennis Oil
+  synonyms:
+  - Evening Primrose Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Ribes Nigrum Seed Oil
+  canonical_name: Ribes Nigrum Seed Oil
+  synonyms:
+  - Black Currant Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Linum Usitatissimum Seed Oil
+  canonical_name: Linum Usitatissimum Seed Oil
+  synonyms:
+  - Flaxseed Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Punica Granatum Seed Oil
+  canonical_name: Punica Granatum Seed Oil
+  synonyms:
+  - Pomegranate Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Moringa Oleifera Seed Oil
+  canonical_name: Moringa Oleifera Seed Oil
+  synonyms:
+  - Moringa Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Adansonia Digitata Seed Oil
+  canonical_name: Adansonia Digitata Seed Oil
+  synonyms:
+  - Baobab Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Sclerocarya Birrea Seed Oil
+  canonical_name: Sclerocarya Birrea Seed Oil
+  synonyms:
+  - Marula Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Opuntia Ficus-Indica Seed Oil
+  canonical_name: Opuntia Ficus-Indica Seed Oil
+  synonyms:
+  - Prickly Pear Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Corylus Avellana Seed Oil
+  canonical_name: Corylus Avellana Seed Oil
+  synonyms:
+  - Hazelnut Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Sesamum Indicum Seed Oil
+  canonical_name: Sesamum Indicum Seed Oil
+  synonyms:
+  - Sesame Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Brassica Campestris Seed Oil
+  canonical_name: Brassica Campestris Seed Oil
+  synonyms:
+  - Canola Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Carthamus Tinctorius Seed Oil
+  canonical_name: Carthamus Tinctorius Seed Oil
+  synonyms:
+  - Safflower Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Glycine Soja Oil
+  canonical_name: Glycine Soja Oil
+  synonyms:
+  - Soybean Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Zea Mays Oil
+  canonical_name: Zea Mays Oil
+  synonyms:
+  - Corn Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Elaeis Guineensis Oil
+  canonical_name: Elaeis Guineensis Oil
+  synonyms:
+  - Palm Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleaginosa. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Cocos Nucifera Butter
+  canonical_name: Cocos Nucifera Butter
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Mangifera Indica Seed Butter
+  canonical_name: Mangifera Indica Seed Butter
+  synonyms:
+  - Mango Butter
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Astrocaryum Murumuru Seed Butter
+  canonical_name: Astrocaryum Murumuru Seed Butter
+  synonyms:
+  - Murumuru Butter
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Astrocaryum Vulgare Kernel Oil
+  canonical_name: Astrocaryum Vulgare Kernel Oil
+  synonyms:
+  - Tucuma Oil
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Bertholletia Excelsa Seed Oil
+  canonical_name: Bertholletia Excelsa Seed Oil
+  synonyms:
+  - Brazil Nut Oil
+  smiles: null
+  category: oil
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Aloe Barbadensis Leaf Juice
+  canonical_name: Aloe Barbadensis Leaf Juice
+  synonyms:
+  - Aloe Vera
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Aloe Barbadensis Leaf Extract
+  canonical_name: Aloe Barbadensis Leaf Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Camellia Sinensis Leaf Extract
+  canonical_name: Camellia Sinensis Leaf Extract
+  synonyms:
+  - Green Tea Extract
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato rico em polifenois. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Centella Asiatica Extract
+  canonical_name: Centella Asiatica Extract
+  synonyms:
+  - Cica
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Centella Asiatica Leaf Water
+  canonical_name: Centella Asiatica Leaf Water
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Hidrolato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Glycyrrhiza Glabra Root Extract
+  canonical_name: Glycyrrhiza Glabra Root Extract
+  synonyms:
+  - Licorice Extract
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Scutellaria Baicalensis Root Extract
+  canonical_name: Scutellaria Baicalensis Root Extract
+  synonyms:
+  - Baicalin source
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Chamomilla Recutita Flower Extract
+  canonical_name: Chamomilla Recutita Flower Extract
+  synonyms:
+  - Matricaria
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Calendula Officinalis Flower Extract
+  canonical_name: Calendula Officinalis Flower Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato vegetal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Hamamelis Virginiana Water
+  canonical_name: Hamamelis Virginiana Water
+  synonyms:
+  - Witch Hazel
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Hidrolato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Rosa Damascena Flower Water
+  canonical_name: Rosa Damascena Flower Water
+  synonyms:
+  - Rose Water
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Hidrolato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Lavandula Angustifolia Flower Water
+  canonical_name: Lavandula Angustifolia Flower Water
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Hidrolato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Melaleuca Alternifolia Leaf Oil
+  canonical_name: Melaleuca Alternifolia Leaf Oil
+  synonyms:
+  - Tea Tree Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Lavandula Angustifolia Oil
+  canonical_name: Lavandula Angustifolia Oil
+  synonyms:
+  - Lavender Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Citrus Limon Peel Oil
+  canonical_name: Citrus Limon Peel Oil
+  synonyms:
+  - Lemon Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Citrus Aurantium Dulcis Peel Oil
+  canonical_name: Citrus Aurantium Dulcis Peel Oil
+  synonyms:
+  - Orange Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Eucalyptus Globulus Leaf Oil
+  canonical_name: Eucalyptus Globulus Leaf Oil
+  synonyms: []
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Mentha Piperita Oil
+  canonical_name: Mentha Piperita Oil
+  synonyms:
+  - Peppermint Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Rosmarinus Officinalis Leaf Oil
+  canonical_name: Rosmarinus Officinalis Leaf Oil
+  synonyms:
+  - Rosemary Oil
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Cananga Odorata Flower Oil
+  canonical_name: Cananga Odorata Flower Oil
+  synonyms:
+  - Ylang Ylang
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Boswellia Serrata Oil
+  canonical_name: Boswellia Serrata Oil
+  synonyms:
+  - Frankincense
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Pogostemon Cablin Oil
+  canonical_name: Pogostemon Cablin Oil
+  synonyms:
+  - Patchouli
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oleo essencial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Parfum
+  canonical_name: Parfum
+  synonyms:
+  - Fragrance
+  - Aroma
+  smiles: null
+  category: fragrance
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura proprietaria. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Titanium Dioxide
+  canonical_name: Titanium Dioxide
+  synonyms:
+  - CI 77891
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Zinc Oxide
+  canonical_name: Zinc Oxide
+  synonyms:
+  - CI 77947
+  smiles: null
+  category: uv_filter
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Iron Oxides
+  canonical_name: Iron Oxides
+  synonyms:
+  - CI 77491
+  - CI 77492
+  - CI 77499
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Mica
+  canonical_name: Mica
+  synonyms: []
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mineral. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: CI 15850
+  canonical_name: CI 15850
+  synonyms:
+  - Red 7
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Corante. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: CI 77491
+  canonical_name: CI 77491
+  synonyms:
+  - Red Iron Oxide
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: CI 77492
+  canonical_name: CI 77492
+  synonyms:
+  - Yellow Iron Oxide
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: CI 77499
+  canonical_name: CI 77499
+  synonyms:
+  - Black Iron Oxide
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: CI 77891
+  canonical_name: CI 77891
+  synonyms: []
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula inorganica. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Hyaluronate
+  canonical_name: Sodium Hyaluronate
+  synonyms:
+  - Hialuronato de sodio
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero; massa molecular variavel. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva
+    via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Hyaluronic Acid
+  canonical_name: Hydrolyzed Hyaluronic Acid
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero hidrolisado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Hyaluronate Crosspolymer
+  canonical_name: Sodium Hyaluronate Crosspolymer
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero reticulado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Collagen
+  canonical_name: Hydrolyzed Collagen
+  synonyms:
+  - Colageno hidrolisado
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Soluble Collagen
+  canonical_name: Soluble Collagen
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Elastin
+  canonical_name: Hydrolyzed Elastin
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Keratin
+  canonical_name: Hydrolyzed Keratin
+  synonyms:
+  - Queratina hidrolisada
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Silk
+  canonical_name: Hydrolyzed Silk
+  synonyms:
+  - Sericin
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Rice Protein
+  canonical_name: Hydrolyzed Rice Protein
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Wheat Protein
+  canonical_name: Hydrolyzed Wheat Protein
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrolyzed Soy Protein
+  canonical_name: Hydrolyzed Soy Protein
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Proteina hidrolisada. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Palmitoyl Tripeptide-1
+  canonical_name: Palmitoyl Tripeptide-1
+  synonyms:
+  - Matrixyl parte
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Palmitoyl Tetrapeptide-7
+  canonical_name: Palmitoyl Tetrapeptide-7
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Palmitoyl Pentapeptide-4
+  canonical_name: Palmitoyl Pentapeptide-4
+  synonyms:
+  - Matrixyl
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Acetyl Hexapeptide-8
+  canonical_name: Acetyl Hexapeptide-8
+  synonyms:
+  - Argireline
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Copper Tripeptide-1
+  canonical_name: Copper Tripeptide-1
+  synonyms:
+  - GHK-Cu
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo quelado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Tripeptide-1
+  canonical_name: Tripeptide-1
+  synonyms:
+  - GHK
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Dipeptide Diaminobutyroyl Benzylamide Diacetate
+  canonical_name: Dipeptide Diaminobutyroyl Benzylamide Diacetate
+  synonyms:
+  - Syn-Ake
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Peptideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ceramide NP
+  canonical_name: Ceramide NP
+  synonyms:
+  - Ceramide 3
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de cadeias. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Ceramide AP
+  canonical_name: Ceramide AP
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de cadeias. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Ceramide EOP
+  canonical_name: Ceramide EOP
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de cadeias. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Ceramide EOS
+  canonical_name: Ceramide EOS
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de cadeias. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Cocos Nucifera (Coconut) Fruit Extract
+  canonical_name: Cocos Nucifera (Coconut) Fruit Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Xanthan Gum
+  canonical_name: Xanthan Gum
+  synonyms:
+  - Goma xantana
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Sclerotium Gum
+  canonical_name: Sclerotium Gum
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Acacia Senegal Gum
+  canonical_name: Acacia Senegal Gum
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Agar
+  canonical_name: Agar
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Carrageenan
+  canonical_name: Carrageenan
+  synonyms:
+  - Chondrus Crispus Extract
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Cellulose Gum
+  canonical_name: Cellulose Gum
+  synonyms:
+  - CMC
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Hydroxyethylcellulose
+  canonical_name: Hydroxyethylcellulose
+  synonyms:
+  - HEC
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Hydroxypropyl Methylcellulose
+  canonical_name: Hydroxypropyl Methylcellulose
+  synonyms:
+  - HPMC
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Carbomer
+  canonical_name: Carbomer
+  synonyms:
+  - Carbopol
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero acrilico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Acrylates/C10-30 Alkyl Acrylate Crosspolymer
+  canonical_name: Acrylates/C10-30 Alkyl Acrylate Crosspolymer
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polyacrylate Crosspolymer-6
+  canonical_name: Polyacrylate Crosspolymer-6
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ammonium Acryloyldimethyltaurate/VP Copolymer
+  canonical_name: Ammonium Acryloyldimethyltaurate/VP Copolymer
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Polyacrylate
+  canonical_name: Sodium Polyacrylate
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polyquaternium-10
+  canonical_name: Polyquaternium-10
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero catinico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Polyquaternium-7
+  canonical_name: Polyquaternium-7
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero catinico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Guar Hydroxypropyltrimonium Chloride
+  canonical_name: Guar Hydroxypropyltrimonium Chloride
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero catinico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Starch
+  canonical_name: Starch
+  synonyms:
+  - Amido
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero natural. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Talc
+  canonical_name: Talc
+  synonyms: []
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mineral. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Bentonite
+  canonical_name: Bentonite
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Argila. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Kaolin
+  canonical_name: Kaolin
+  synonyms:
+  - Argila branca
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Argila. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Montmorillonite
+  canonical_name: Montmorillonite
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Argila. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Charcoal Powder
+  canonical_name: Charcoal Powder
+  synonyms:
+  - Carvao ativado
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Particula. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Chloride
+  canonical_name: Sodium Chloride
+  synonyms:
+  - Sal
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal inorganico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Magnesium Sulfate
+  canonical_name: Magnesium Sulfate
+  synonyms:
+  - Sal de Epsom
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal inorganico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Calcium Pantothenate
+  canonical_name: Calcium Pantothenate
+  synonyms:
+  - Vit B5 estavel
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Zinc Gluconate
+  canonical_name: Zinc Gluconate
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Copper Gluconate
+  canonical_name: Copper Gluconate
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Magnesium Ascorbyl Phosphate
+  canonical_name: Magnesium Ascorbyl Phosphate
+  synonyms:
+  - MAP
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal de vit C. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Sodium Metabisulfite
+  canonical_name: Sodium Metabisulfite
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Redutor. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Sulfite
+  canonical_name: Sodium Sulfite
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Redutor. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Alcohol Denat.
+  canonical_name: Alcohol Denat.
+  synonyms:
+  - Alcool desnaturado
+  smiles: null
+  category: solvent
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura com denaturante. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: C12-15 Alkyl Benzoate
+  canonical_name: C12-15 Alkyl Benzoate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de esteres. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Trideceth-6
+  canonical_name: Trideceth-6
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Laureth-23
+  canonical_name: Laureth-23
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Laureth-4
+  canonical_name: Laureth-4
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Cetearyl Glucoside
+  canonical_name: Cetearyl Glucoside
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Arachidyl Glucoside
+  canonical_name: Arachidyl Glucoside
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sorbitan Stearate
+  canonical_name: Sorbitan Stearate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sorbitan Laurate
+  canonical_name: Sorbitan Laurate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sucrose Stearate
+  canonical_name: Sucrose Stearate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sucrose Polystearate
+  canonical_name: Sucrose Polystearate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de esteres. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Polyglyceryl-3 Methylglucose Distearate
+  canonical_name: Polyglyceryl-3 Methylglucose Distearate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polyglyceryl-10 Laurate
+  canonical_name: Polyglyceryl-10 Laurate
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Cetearyl Methicone
+  canonical_name: Cetearyl Methicone
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Phenyl Trimethicone
+  canonical_name: Phenyl Trimethicone
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Amodimethicone
+  canonical_name: Amodimethicone
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone catinico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Trimethylsiloxysilicate
+  canonical_name: Trimethylsiloxysilicate
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone resinoso. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Lauryl Methacrylate/Glycol Dimethacrylate Crosspolymer
+  canonical_name: Lauryl Methacrylate/Glycol Dimethacrylate Crosspolymer
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Bis-PEG-18 Methyl Ether Dimethyl Silane
+  canonical_name: Bis-PEG-18 Methyl Ether Dimethyl Silane
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: PEG-40 Hydrogenated Castor Oil
+  canonical_name: PEG-40 Hydrogenated Castor Oil
+  synonyms: []
+  smiles: null
+  category: solubilizer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: PEG-12 Dimethicone
+  canonical_name: PEG-12 Dimethicone
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Cocoyl Apple Amino Acids
+  canonical_name: Sodium Cocoyl Apple Amino Acids
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Methyl Cocoyl Taurate
+  canonical_name: Sodium Methyl Cocoyl Taurate
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Lauroyl Methyl Isethionate
+  canonical_name: Sodium Lauroyl Methyl Isethionate
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Lauroyl Oat Amino Acids
+  canonical_name: Sodium Lauroyl Oat Amino Acids
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Cocamidopropyl Hydroxysultaine
+  canonical_name: Cocamidopropyl Hydroxysultaine
+  synonyms: []
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ammonium Lauryl Sulfate
+  canonical_name: Ammonium Lauryl Sulfate
+  synonyms:
+  - ALS
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de cadeias. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Laureth Sulfate
+  canonical_name: Sodium Laureth Sulfate
+  synonyms:
+  - SLES
+  smiles: null
+  category: surfactant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Etoxilado (mistura). Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Willow Bark Extract
+  canonical_name: Willow Bark Extract
+  synonyms:
+  - Salix Alba Bark Extract
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Fonte natural de salicilatos. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Panax Ginseng Root Extract
+  canonical_name: Panax Ginseng Root Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ectoin
+  canonical_name: Ectoin
+  synonyms:
+  - Ectoine
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Molecula protetora. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Beta-Glucan
+  canonical_name: Beta-Glucan
+  synonyms:
+  - Beta-glucano
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Fucose
+  canonical_name: Fucose
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Acucar. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Galactose
+  canonical_name: Galactose
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Acucar. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Glucose
+  canonical_name: Glucose
+  synonyms:
+  - Dextrose
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Acucar. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Fructose
+  canonical_name: Fructose
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Acucar. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sucrose
+  canonical_name: Sucrose
+  synonyms:
+  - Sacarose
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Acucar. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Honey Extract
+  canonical_name: Honey Extract
+  synonyms:
+  - Mel
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Propolis Extract
+  canonical_name: Propolis Extract
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Snail Secretion Filtrate
+  canonical_name: Snail Secretion Filtrate
+  synonyms:
+  - Baba de caracol
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Filtrado biologico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Colostrum
+  canonical_name: Colostrum
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Biologico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Lactate
+  canonical_name: Sodium Lactate
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal do lactato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Potassium Lactate
+  canonical_name: Potassium Lactate
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal do lactato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Ammonium Lactate
+  canonical_name: Ammonium Lactate
+  synonyms: []
+  smiles: null
+  category: humectant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal do lactato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Sodium Gluconate
+  canonical_name: Sodium Gluconate
+  synonyms: []
+  smiles: null
+  category: chelator
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Quelante. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Benzoate/K sorbate
+  canonical_name: Sodium Benzoate/K sorbate
+  synonyms: []
+  smiles: null
+  category: preservative
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Blenda comercial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Tocopherol Acetate blend
+  canonical_name: Tocopherol Acetate blend
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Blenda. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ascorbyl Palmitate
+  canonical_name: Ascorbyl Palmitate
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester lipofilico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Tetrahexyldecyl Ascorbate
+  canonical_name: Tetrahexyldecyl Ascorbate
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sinonimo comercial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrogenated Lecithin
+  canonical_name: Hydrogenated Lecithin
+  synonyms:
+  - Fosfolipidios
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de fosfolipidios. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Lecithin
+  canonical_name: Lecithin
+  synonyms: []
+  smiles: null
+  category: emulsifier
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de fosfolipidios. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sphingolipids
+  canonical_name: Sphingolipids
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Phytosterols
+  canonical_name: Phytosterols
+  synonyms:
+  - Beta-sitosterol
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de esterois. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Beta-Sitosterol
+  canonical_name: Beta-Sitosterol
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Esterol. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Uric Acid
+  canonical_name: Uric Acid
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Molecula. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Taurine
+  canonical_name: Taurine
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Aminoacido. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Carnitine
+  canonical_name: Carnitine
+  synonyms:
+  - L-Carnitine
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Aminoacido. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Acetyl Carnitine HCl
+  canonical_name: Acetyl Carnitine HCl
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Creatine
+  canonical_name: Creatine
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Molecula. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Pyridoxine HCl
+  canonical_name: Pyridoxine HCl
+  synonyms:
+  - Vit B6
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Biotin
+  canonical_name: Biotin
+  synonyms:
+  - Vit B7
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Vitamina. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Folic Acid
+  canonical_name: Folic Acid
+  synonyms:
+  - Vit B9
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Vitamina. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Thiamine HCl
+  canonical_name: Thiamine HCl
+  synonyms:
+  - Vit B1
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Sal. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Riboflavin
+  canonical_name: Riboflavin
+  synonyms:
+  - Vit B2
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Vitamina. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Cyanocobalamin
+  canonical_name: Cyanocobalamin
+  synonyms:
+  - Vit B12
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Vitamina. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Retinyl Propionate
+  canonical_name: Retinyl Propionate
+  synonyms: []
+  smiles: null
+  category: active
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Derivado de retinol. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Beta-Carotene
+  canonical_name: Beta-Carotene
+  synonyms:
+  - CI 40800
+  smiles: null
+  category: colorant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Carotenoide. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Lycopene
+  canonical_name: Lycopene
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Carotenoide. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Lutein
+  canonical_name: Lutein
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Carotenoide. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Zeaxanthin
+  canonical_name: Zeaxanthin
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Carotenoide. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Astaxanthin
+  canonical_name: Astaxanthin
+  synonyms: []
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Carotenoide. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Coconut Alkanes
+  canonical_name: Coconut Alkanes
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Coco-Caprylate
+  canonical_name: Coco-Caprylate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Coco-Caprylate/Caprate
+  canonical_name: Coco-Caprylate/Caprate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Heptyl Undecylenate
+  canonical_name: Heptyl Undecylenate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ethyl Oleate
+  canonical_name: Ethyl Oleate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Ethyl Linoleate
+  canonical_name: Ethyl Linoleate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Oleyl Alcohol
+  canonical_name: Oleyl Alcohol
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Alcool insaturado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hexyldecanol
+  canonical_name: Hexyldecanol
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Alcool. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Hexyldecanol
+  canonical_name: Hexyldecanol
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Alcool. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Neopentyl Glycol Diheptanoate
+  canonical_name: Neopentyl Glycol Diheptanoate
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Ester. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Isododecane blend
+  canonical_name: Isododecane blend
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mistura de isomeros. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Hydrogenated Polyisobutene
+  canonical_name: Hydrogenated Polyisobutene
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polyisobutene
+  canonical_name: Polyisobutene
+  synonyms: []
+  smiles: null
+  category: emollient
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Polyethylene
+  canonical_name: Polyethylene
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Silica
+  canonical_name: Silica
+  synonyms:
+  - Silica dimethyl silylate
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Mineral. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Dimethicone/Vinyl Dimethicone Crosspolymer
+  canonical_name: Dimethicone/Vinyl Dimethicone Crosspolymer
+  synonyms: []
+  smiles: null
+  category: polymer
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Silicone reticulado. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Polyacryloyldimethyl Taurate
+  canonical_name: Sodium Polyacryloyldimethyl Taurate
+  synonyms: []
+  smiles: null
+  category: thickener
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polimero. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Maltodextrin
+  canonical_name: Maltodextrin
+  synonyms: []
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Polissacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Cyclodextrin
+  canonical_name: Cyclodextrin
+  synonyms:
+  - Beta-Cyclodextrin
+  smiles: null
+  category: other
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Oligossacarideo. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Serenoa Serrulata Fruit Extract
+  canonical_name: Serenoa Serrulata Fruit Extract
+  synonyms:
+  - Saw Palmetto
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Equisetum Arvense Extract
+  canonical_name: Equisetum Arvense Extract
+  synonyms:
+  - Horsetail
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Urtica Dioica Extract
+  canonical_name: Urtica Dioica Extract
+  synonyms:
+  - Nettle
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Pisum Sativum Sprout Extract
+  canonical_name: Pisum Sativum Sprout Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Kigelia Africana Fruit Extract
+  canonical_name: Kigelia Africana Fruit Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Quillaja Saponaria Bark Extract
+  canonical_name: Quillaja Saponaria Bark Extract
+  synonyms: []
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato saponinico. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Terminalia Ferdinandiana Extract
+  canonical_name: Terminalia Ferdinandiana Extract
+  synonyms:
+  - Kakadu Plum
+  smiles: null
+  category: extract
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Haematococcus Pluvialis Extract
+  canonical_name: Haematococcus Pluvialis Extract
+  synonyms:
+  - Astaxantina
+  smiles: null
+  category: antioxidant
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Extrato. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Tetrasodium Glutamate Diacetate
+  canonical_name: Tetrasodium Glutamate Diacetate
+  synonyms:
+  - GLDA
+  smiles: null
+  category: chelator
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Quelante biodegradavel. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS
+    quando necessario.
+  source: mixture_or_polymer
+- inci: Sodium Gluconate
+  canonical_name: Sodium Gluconate
+  synonyms: []
+  smiles: null
+  category: chelator
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Quelante. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando necessario.
+  source: mixture_or_polymer
+- inci: Phenoxyethanol/Ethylhexylglycerin
+  canonical_name: Phenoxyethanol/Ethylhexylglycerin
+  synonyms: []
+  smiles: null
+  category: preservative
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Blenda comercial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
+- inci: Potassium Sorbate/Sodium Benzoate
+  canonical_name: Potassium Sorbate/Sodium Benzoate
+  synonyms: []
+  smiles: null
+  category: preservative
+  typical_use_pct_min: 0.0
+  typical_use_pct_max: 100.0
+  ph_stability_range: null
+  incompatibilities: []
+  cost_per_kg: null
+  notes: Blenda comercial. Sem SMILES unico (mistura, polimero, particula ou extrato); resolva via PubChem/CAS quando
+    necessario.
+  source: mixture_or_polymer
