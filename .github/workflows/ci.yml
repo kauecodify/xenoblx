@@ -1,0 +1,87 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  core:
+    name: core lint + type + tests + coverage
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: core
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff check src/xenoblx tests
+      - run: ruff format --check src/xenoblx tests
+        continue-on-error: true
+      - run: mypy src/xenoblx
+      - run: pytest --cov=xenoblx --cov-report=term-missing --cov-fail-under=80
+
+  app:
+    name: app tests
+    runs-on: ubuntu-latest
+    needs: core
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "../core" -e .
+      - run: ruff check src/xenoblx_app tests
+        continue-on-error: true
+      - run: env PYTHONPATH=src pytest -q
+
+  e2e:
+    name: Playwright E2E
+    runs-on: ubuntu-latest
+    needs: app
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "../core" -e . playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: env PYTHONPATH=src pytest tests/test_e2e.py -q
+
+  docker:
+    name: Docker build
+    runs-on: ubuntu-latest
+    needs: app
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t xenoblx-app:ci .
+      - run: docker run -d --name xenoblx -p 8000:8000 xenoblx-app:ci
+      - run: |
+          for i in $(seq 1 30); do
+            if docker exec xenoblx python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/v1/health')" 2>/dev/null; then
+              echo healthy; exit 0
+            fi
+            sleep 2
+          done
+          echo "container did not become healthy"; exit 1
+      - run: docker stop xenoblx
+
+  docs:
+    name: MkDocs build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install mkdocs
+      - run: mkdocs build --strict

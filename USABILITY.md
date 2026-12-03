@@ -32,6 +32,24 @@ Superfícies de UX: `CLI` (comando `xenoblx`), `API` (FastAPI `/v1/*`),
 | 16 | **PubChem** | Fallback de resolução INCI→SMILES quando o ingrediente não está na base curada. **Estado:** `implemented` (Fase 1, cliente de fallback com cache local; requisição de rede só sob `--fallback pubchem`) | UI: badge "Resolvido via PubChem" no card do ingrediente, com botão "confirmar e adicionar à base local". CLI: `xenoblx resolve "X" --fallback pubchem`. API: `GET /v1/resolve?inci=X&fallback=pubchem` | **Vê:** o dado resolvido marcado como fonte externa não curada. **Faz:** confirma e promove o ingrediente à base local (PR em YAML). **Recebe:** nunca fica bloqueado por ingrediente ausente, mas sempre sabe quando o dado veio de fonte externa. |
 | 17 | **COSING** | Segunda fonte de fallback (referência regulatória da UE para INCI e restrições de uso). **Estado:** `implemented` (Fase 1, tabela de restrições curada a partir de COSING em `data/cosing_restrictions.yaml`; sincronização automática completa na Fase 3) | UI: badge "Restrição COSING" quando o uso excede o limite regulatório; badge de origem nos cards. CLI: `xenoblx resolve "X" --check-cosing`. API: campo `cosing` no payload de `/v1/resolve` e `/v1/ingredients` | **Vê:** restrições regulatórias (função permitida, concentração máxima) junto ao ingrediente. **Faz:** verifica se o % usado respeita o limite COSING antes de formular. **Recebe:** observação de severidade `regulatory` quando excede, com citação da fonte. |
 
+## 1.5 CédulaViva — matriz dos 8 módulos comunitários
+
+> CédulaViva é a aplicação irmã do Xenoblx (Fase 4): cédula estudantil
+> digital em 3D com histórico auditável campo a campo, offline-first e
+> LGPD-friendly (dados apenas no dispositivo). Diretório `cedulaviva/`.
+> Design preto e branco; único acento: logo em ciano `#22d3ee`.
+
+| # | Sistema | Ponto de integração no Xenoblx | Superfície de UX | O que o usuário final vê, faz e recebe |
+|---|---|---|---|---|
+| 18 | **Validação institucional (API da universidade)** | Campo `instituição` da cédula + verificação por endpoint institucional (USP, UNICAMP, UFs, IFs, particulares). **Estado:** `deferred` — justificativa: cada universidade expõe sistema acadêmico heterogêneo (JupiterWeb, SIGAA, SUAP) e exige acordo institucional; previsto para a fase pós-roadmap | UI: botão "Validar cédula" no card 3D, que consulta a API da instituição e carimba o resultado; badge "validada pela instituição" com data. CLI: nenhum (app standalone). API: endpoint institucional externo | **Vê:** o badge de validação com data e origem. **Faz:** solicita a validação com um clique a partir da cédula já preenchida. **Recebe:** prova de vínculo institucional verificável, sem enviar dados para servidores de terceiros. |
+| 19 | **gov.br / ID Jovem** | Integração com login gov.br para comprovar elegibilidade ao ID Jovem (Lei 12.852/2013). **Estado:** `deferred` — justificativa: credenciamento gov.br (OAuth institucional) depende de registro do projeto; previsto para a fase pós-roadmap | UI: botão "Vincular ID Jovem" nas Configurações, com selo de elegibilidade exibido no card. CLI: nenhum. API: gov.br (externa) | **Vê:** selo de elegibilidade ID Jovem no card. **Faz:** autentica uma única vez via gov.br, sem cadastrar senha nova. **Recebe:** meia-entrada e benefícios comprovados por documento digital, junto à cédula no mesmo app. |
+| 20 | **Mural geolocalizado por campus** | Aba "Comunidade" com as demandas mapeadas (12 pautas com fonte: PNAES, Lei 12.933/2013, ID Jovem, Lei de Cotas). **Estado:** `implemented` (Fase 4, mural local com voto/apoio); `deferred` a geolocalização — justificativa: requer backend e permissão de localização por campus | UI: aba "Comunidade" com filtro por campus (quando geo ativo) e ranking de apoio por pauta. CLI: nenhum. API: nenhuma (dados locais) | **Vê:** as demandas coletivas com fonte legal citada e contagem de apoios. **Faz:** apoia pautas, filtra pelo próprio campus. **Recebe:** visão priorizada do que a comunidade do campus demanda. |
+| 21 | **Export de pauta em PDF (DCE/CA)** | Geração de documento formal a partir das pautas apoiadas, para protocolo no DCE/CA. **Estado:** `deferred` — justificativa: geração de PDF client-side exigiria dependência pesada; previsto para a fase pós-roadmap | UI: botão "Exportar pauta em PDF" na aba Comunidade; alternativa atual: impressão da aba via print-mode. CLI: nenhum. API: nenhuma | **Vê:** a pauta formatada com demandas, fontes e contagem. **Faz:** exporta ou imprime o documento para protocolo formal. **Recebe:** material pronto para apresentação em reunião de DCE/CA. |
+| 22 | **Notificações push (service worker)** | Service worker do CédulaViva (`cedulaviva/sw.js`) já registra o handler `notificationclick`. **Estado:** `implemented` (Fase 4, notificações locais: aviso de validade da cédula); `deferred` push server — justificativa: push real exige backend com chaves VAPID | UI: permissão de notificação nas Configurações; alerta local de validade/PAO da cédula. CLI: nenhum. API: nenhuma (local) | **Vê:** notificação de validade expirando. **Faz:** habilita notificações uma vez. **Recebe:** alerta no dispositivo sem servidor próprio e sem qualquer envio de dados. |
+| 23 | **Modo assembleia** | Projeção coletiva das pautas com contagem ao vivo. **Estado:** `deferred` — justificativa: exige sincronização multi-dispositivo (backend) que contradiz o princípio "dados só no dispositivo" da Fase 4; previsto para a fase pós-roadmap | UI: botão "Modo assembleia" na aba Comunidade, tela de projeção com pauta atual e contagem. CLI: nenhum. API: nenhuma | **Vê:** as pautas em tela grande com contagem ao vivo. **Faz:** preside a votação presencial com o celular como urna de apoio. **Recebe:** ata da assembleia exportável com timestamp. |
+| 24 | **Voto anônimo** | Voto local sem vínculo com matrícula ou nome. **Estado:** `implemented` (Fase 4): checkbox "Votar como anônimo (padrão)" na aba Comunidade; votos ficam em `localStorage` sem qualquer identificador | UI: checkbox de anonimato no topo da aba Comunidade; contagem agregada por pauta. CLI: nenhum. API: nenhuma (dados locais) | **Vê:** contagem de apoios sem lista de votantes. **Faz:** vota sem se identificar, com anonimato como padrão. **Recebe:** confirmação de que o voto não é vinculado a nenhum dado pessoal (LGPD by design). |
+| 25 | **Timeline de conquistas** | Registro histórico das pautas conquistadas pela comunidade. **Estado:** `deferred` — justificativa: requer histórico coletivo compartilhado entre dispositivos; o histórico auditável individual (campo a campo, com diff e restore) já está implementado na Fase 4 | UI: seção "Conquistas" na aba Comunidade, com data, pauta e evidência de cada vitória. CLI: nenhum. API: nenhuma | **Vê:** a linha do tempo de vitórias da comunidade. **Faz:** acompanha o que já foi conquistado e o que está em pauta. **Recebe:** memória coletiva auditável — cada conquista com data e fonte. |
+
 ## 2. Checkpoints de usabilidade dentro das fases
 
 ### Fase 1 — `xenoblx-core`
@@ -63,6 +81,17 @@ Superfícies de UX: `CLI` (comando `xenoblx`), `API` (FastAPI `/v1/*`),
 | Usabilidade mensurável | Cada sistema integrado tem teste de usabilidade validado no CI (snapshot de relatório + tempo de tarefa) |
 | Demo | Fluxo completo demonstrável: fórmula → observações → otimização → relatório |
 
+### Fase 4 — CédulaViva 3D
+
+| Checkpoint | Critério verificável |
+|---|---|
+| Foto em 3D | Atualizar a foto da cédula em < 15 s, com um único botão (arquivo ou câmera), comprimida a 256px |
+| Diff legível | Ler o diff de qualquer alteração (antes → depois, campo a campo) sem abrir código; restaurar cria nova versão |
+| Cédula 3D | Rotação por arraste, flip frente/verso, flutuação idle e brilho holográfico que segue o ângulo |
+| Compartilhamento | Link com hash base64 importa a cédula após confirmação explícita |
+| Print/PWA | Print-mode reproduz a cédula em papel; manifest + service worker permitem instalação e uso offline |
+| LGPD | Foto, assinatura e observações permanecem apenas em `localStorage` |
+
 ## 3. Critérios de aceitação da matriz
 
 - Toda linha tem superfície de UX concreta (tela, comando ou endpoint).
@@ -79,3 +108,4 @@ Superfícies de UX: `CLI` (comando `xenoblx`), `API` (FastAPI `/v1/*`),
 | 0.5 | 2026-02-14 | Matriz inicial criada: 17 sistemas mapeados |
 | 1 | 2026-02-14 | RDKit, OpenMix (adapter), HSPiT, coscheminformatics, Optuna, PubChem e COSING marcados `implemented`; PySFBox, SGA-U-Net, Skyntri, EV-Net, EVOmicsDB marcados `deferred` com justificativa |
 | 2 | 2026-02-14 | BioCosMe, pHigment, Perm, GeomHair marcados `implemented` (motor + calibração + histórico); endpoints feature-flag adicionados |
+| 4 | 2026-02-14 | Seção 1.5 criada: 8 módulos do CédulaViva mapeados; voto anônimo, mural local e notificações locais `implemented`; validação institucional, gov.br/ID Jovem, geo-mural, PDF de pauta, modo assembleia e timeline `deferred` com justificativa |

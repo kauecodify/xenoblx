@@ -1,0 +1,27 @@
+name: stress-benchmark
+ph: 3.0
+components:
+  - inci: Water
+    pct: 40
+    phase: water
+  - inci: Niacinamide
+    pct: 15
+    phase: active
+  - inci: Glycolic Acid
+    pct: 12
+    phase: water
+  - inci: Ascorbic Acid
+    pct: 10
+    phase: water
+  - inci: Retinol
+    pct: 3
+    phase: oil
+  - inci: Sodium Hydroxide
+    pct: 8
+    phase: water
+  - inci: Salicylic Acid
+    pct: 6
+    phase: oil
+  - inci: Phenoxyethanol
+    pct: 6
+    phase: water
