@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    image: xenoblx-app:latest
+    ports:
+      - "8000:8000"
+    environment:
+      XENOBLX_API_KEY: xenoblx-local-key
+      XENOBLX_ENABLE_BIOSENSOR: "1"
+      XENOBLX_ENABLE_HAIR: "1"
+      XENOBLX_ENABLE_BENCHMARK: "1"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/v1/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
