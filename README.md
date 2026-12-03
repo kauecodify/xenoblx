@@ -113,37 +113,6 @@ persistência da fórmula em localStorage, manifest + service worker
 Visualização 3D obrigatória implementada: esfera HSP (Three.js) na aba
 Estabilidade e molécula 3D (3Dmol.js) no card de ingrediente.
 
-## CédulaViva 3D
-
-Diretório `cedulaviva/`. Cédula estudantil digital auditável, sem
-backend, dados apenas no dispositivo (LGPD). Design preto e branco; o
-único acento de cor é o logotipo "CedulaViva" em ciano `#22d3ee`.
-
-- **Cédula em 3D real**: perspectiva, rotação por arraste de mouse/toque,
-  flip frente/verso, flutuação idle e brilho holográfico que segue o
-  ângulo do ponteiro.
-- **Frente**: foto (câmera ou upload, comprimida a 256px, um único
-  botão — critério: atualizar em menos de 15 segundos), nome, matrícula,
-  curso, instituição, validade, badge de versão `vN` e QR verificável
-  (CDN com fallback determinístico offline).
-- **Verso**: regras de uso, assinatura desenhada em canvas e observações
-  (alergias/condições).
-- **Histórico auditável**: cada salvamento cria uma versão com diff
-  campo a campo (antes → depois) legível sem abrir código; cada campo
-  alterado tem botão "restaurar", que cria uma nova versão — nada é
-  apagado.
-- **Compartilhamento**: link com hash base64url; importação só após
-  confirmação explícita.
-- **PWA**: manifest + service worker (instalável e offline), print-mode
-  para a versão física em papel, tema claro/escuro, i18n pt-BR/en-US.
-- **Comunidade**: mural com 12 demandas mapeadas com fonte legal
-  (PNAES, Lei 12.933/2013, ID Jovem, Lei de Cotas, LBI, PROIES), voto
-  local e anônimo por padrão. Integrações institucionais (validação por
-  API da universidade, gov.br/ID Jovem, mural geolocalizado, export de
-  pauta em PDF para DCE/CA, notificações push, modo assembleia, timeline
-  de conquistas) estão mapeadas em `USABILITY.md` seção 1.5 como fases
-  seguintes.
-
 ```bash
 python -m http.server -d cedulaviva 8080
 # http://localhost:8080
