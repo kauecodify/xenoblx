@@ -1,6 +1,6 @@
 # xenoblx
 
-<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/5a873138-908a-4a31-b294-2a046ea5072e" />
+<img width="2720" height="1530" alt="Gemini_Generated_Image_q7rddrq7rddrq7rd" src="https://github.com/user-attachments/assets/499b713f-d7d2-47f6-930e-804ccb6f936d" />
 
 Framework de formulação cosmética computacional auditável, com aplicação
 web completa e o CédulaViva 3D, uma cédula estudantil digital auditável.
