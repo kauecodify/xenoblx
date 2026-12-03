@@ -1,0 +1,12 @@
+id: phigment-unha-v1
+substrate: nail
+source_system: phigment
+confidence: 0.5
+validated: false
+notes: "Perfil para unha (pHigment). Substrato não validado: confiança reduzida por transparência."
+points:
+  - {rgb: [223, 80, 130], ph: 5.6}
+  - {rgb: [230, 96, 142], ph: 6.0}
+  - {rgb: [238, 116, 158], ph: 6.4}
+  - {rgb: [246, 140, 178], ph: 6.9}
+  - {rgb: [250, 166, 200], ph: 7.3}

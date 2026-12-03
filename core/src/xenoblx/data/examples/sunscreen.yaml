@@ -1,0 +1,22 @@
+name: "Protetor solar FPS 50"
+ph: 6.5
+claim: "FPS 50 amplo espectro"
+process: "Dispersar filtros na fase oleo; emulsificar a 70C."
+components:
+  - {inci: Water, pct: 45.0, phase: water}
+  - {inci: Glycerin, pct: 5.0, phase: water}
+  - {inci: Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, pct: 6.0, phase: oil}
+  - {inci: Diethylamino Hydroxybenzoyl Hexyl Benzoate, pct: 5.0, phase: oil}
+  - {inci: Ethylhexyl Triazone, pct: 3.0, phase: oil}
+  - {inci: Caprylic/Capric Triglyceride, pct: 12.0, phase: oil}
+  - {inci: C12-15 Alkyl Benzoate, pct: 8.0, phase: oil}
+  - {inci: Cetearyl Alcohol, pct: 2.5, phase: oil}
+  - {inci: Glyceryl Stearate, pct: 2.5, phase: oil}
+  - {inci: Dimethicone, pct: 3.0, phase: oil}
+  - {inci: Titanium Dioxide, pct: 3.0, phase: oil}
+  - {inci: Phenoxyethanol, pct: 0.8, phase: water}
+  - {inci: Ethylhexylglycerin, pct: 0.5, phase: water}
+  - {inci: Xanthan Gum, pct: 0.2, phase: water}
+  - {inci: Disodium EDTA, pct: 0.1, phase: water}
+  - {inci: Sodium Hydroxide, pct: 0.1, phase: water}
+  - {inci: Parfum, pct: 0.3, phase: water}

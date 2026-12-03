@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>xenoblx — formulacao cosmestica auditavel</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/3Dmol/2.0.4/3Dmol-min.js" defer></script>
+<script src="https://unpkg.com/smiles-drawer@2.0.1/dist/smiles-drawer.min.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">xenoblx</span><span class="tag" data-i18n="tagline"></span></div>
+  <nav id="tabs"></nav>
+  <div class="header-actions">
+    <button id="theme-toggle" class="ghost" aria-label="theme">◐</button>
+    <button id="lang-toggle" class="ghost">pt-BR</button>
+  </div>
+</header>
+<main>
+  <section id="tab-mesa" class="tab">
+    <h2 data-i18n="bench.title"></h2>
+    <p class="hint" data-i18n="bench.hint"></p>
+    <div class="row">
+      <input id="f-name" placeholder="Nome da fórmula" />
+      <input id="f-ph" type="number" step="0.1" min="0" max="14" placeholder="pH" />
+      <button id="btn-evaluate" data-i18n="bench.evaluate"></button>
+      <button id="btn-report" class="ghost" data-i18n="bench.report"></button>
+      <button id="btn-load-example" class="ghost" data-i18n="bench.example"></button>
+    </div>
+    <div class="row row-add">
+      <input id="add-inci" list="inci-list" placeholder="INCI" />
+      <datalist id="inci-list"></datalist>
+      <input id="add-pct" type="number" step="0.1" min="0.1" placeholder="%" />
+      <select id="add-phase"><option value="water">water</option><option value="oil">oil</option><option value="active">active</option></select>
+      <button id="btn-add" data-i18n="bench.add"></button>
+    </div>
+    <div class="total-bar"><span data-i18n="bench.total"></span><strong id="total-pct">0%</strong><span id="total-warn" class="warn hidden" data-i18n="bench.totalWarn"></span></div>
+    <table id="components-table"><thead><tr><th>INCI</th><th>%</th><th>phase</th><th></th></tr></thead><tbody></tbody></table>
+    <div id="obs-panel"></div>
+    <div id="stability-panel"></div>
+    <div id="hsp-3d" class="viewer3d hidden"></div>
+  </section>
+
+  <section id="tab-relatorio" class="tab hidden">
+    <h2 data-i18n="report.title"></h2>
+    <button id="btn-report2" data-i18n="bench.report"></button>
+    <button id="btn-download-report" class="ghost" data-i18n="report.download"></button>
+    <pre id="report-out" class="mono"></pre>
+  </section>
+
+  <section id="tab-otimizador" class="tab hidden">
+    <h2 data-i18n="opt.title"></h2>
+    <p class="hint" data-i18n="opt.hint"></p>
+    <div id="weight-sliders"></div>
+    <div class="row"><button id="btn-optimize" data-i18n="opt.run"></button><span id="opt-seed"></span></div>
+    <div id="opt-results"></div>
+  </section>
+
+  <section id="tab-biblioteca" class="tab hidden">
+    <h2 data-i18n="lib.title"></h2>
+    <div class="row"><input id="lib-search" placeholder="Buscar INCI / sinônimo" /><button id="btn-search" data-i18n="lib.search"></button></div>
+    <div id="lib-results"></div>
+  </section>
+
+  <section id="tab-estabilidade" class="tab hidden">
+    <h2 data-i18n="stab.title"></h2>
+    <p class="hint" data-i18n="stab.hint"></p>
+    <div id="stab-out"></div>
+    <div id="stab-3d" class="viewer3d"></div>
+  </section>
+
+  <section id="tab-benchmark" class="tab hidden">
+    <h2 data-i18n="bench2.title"></h2>
+    <div class="row"><button id="btn-bench-openmix">OpenMix</button><button id="btn-bench-skintwin" class="ghost">SkinTwin</button></div>
+    <pre id="bench-out" class="mono"></pre>
+  </section>
+
+  <section id="tab-biosensor" class="tab hidden">
+    <h2 data-i18n="bio.title"></h2>
+    <p class="hint" data-i18n="bio.hint"></p>
+    <div class="row">
+      <select id="bio-cal">
+        <option value="biocosme-v1">BioCosMe — batom (validado)</option>
+        <option value="phigment-unha-v1">pHigment — unha (não validado)</option>
+        <option value="phigment-tatuagem-v1">pHigment — tatuagem (não validado)</option>
+      </select>
+      <input id="bio-rgb" placeholder="R,G,B (ex.: 232,88,138)" />
+      <button id="btn-bio">Ler pH</button>
+    </div>
+    <div id="bio-out"></div>
+  </section>
+
+  <section id="tab-hair" class="tab hidden">
+    <h2 data-i18n="hair.title"></h2>
+    <p class="hint" data-i18n="hair.hint"></p>
+    <div id="hair-treatments"></div>
+    <div class="row">
+      <select id="hair-kind"><option>bleach</option><option>progressive</option><option>relaxer</option><option>heat</option><option>coloring</option><option>perm</option></select>
+      <input id="hair-week" type="number" placeholder="semana" min="0" />
+      <input id="hair-int" type="number" step="0.1" placeholder="intensidade" min="0" max="2" value="1" />
+      <button id="btn-hair-add" data-i18n="hair.add"></button>
+      <button id="btn-hair-sim" data-i18n="hair.sim"></button>
+    </div>
+    <div id="hair-out"></div>
+  </section>
+
+  <section id="tab-config" class="tab hidden">
+    <h2 data-i18n="conf.title"></h2>
+    <div class="card">
+      <label><input type="checkbox" id="learn-mode" /> <span data-i18n="conf.learn"></span></label>
+      <p class="hint" data-i18n="conf.offline"></p>
+      <p class="hint" data-i18n="conf.disclaimer"></p>
+      <p class="hint">API key local: header X-API-Key (padrao xenoblx-local-key).</p>
+    </div>
+  </section>
+</main>
+
+<dialog id="ing-modal">
+  <div class="modal-head"><strong id="ing-title"></strong><button id="ing-close" class="ghost">✕</button></div>
+  <div id="ing-badges"></div>
+  <div id="ing-desc"></div>
+  <div id="ing-3d" class="viewer3d small"></div>
+  <p class="hint" data-i18n="lib.viewer3d"></p>
+</dialog>
+
+<footer><span data-i18n="footer"></span></footer>
+<script src="app.js"></script>
+</body>
+</html>

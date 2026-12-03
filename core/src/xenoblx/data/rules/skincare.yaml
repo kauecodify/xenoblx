@@ -1,0 +1,610 @@
+version: "2026.02.1"
+rules:
+  - id: SKIN-001
+    severity: high
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+    message: Retinol e vitamina C pura na mesma formulacao exigem cuidados de veiculo.
+    message_en: Retinol and pure vitamin C in the same formula require careful vehicle design.
+    rationale: Retinol e estavel perto de pH 5-7; a vitamina C pura precisa de pH 3.0-3.8. No mesmo produto, um dos dois ativos sai da faixa de estabilidade, aumentando degradacao e irritacao.
+    confidence: 0.7
+    source: "Draelos, Cosmeceuticals; pratica de formulacao"
+  - id: SKIN-002
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: ingredient_any
+          values: [Glycolic Acid, Lactic Acid, Mandelic Acid, Malic Acid, Tartaric Acid]
+    message: Retinol combinado com AHA aumenta risco de irritacao.
+    message_en: Retinol combined with AHA increases irritation risk.
+    rationale: Os dois ativos aceleram renovacao celular e reduzem a barreira ao mesmo tempo; a combinacao e usada, mas com introducao gradual e monitoramento.
+    confidence: 0.65
+    source: "Literatura cosmeceutica"
+  - id: SKIN-003
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: ingredient
+          ingredient: Salicylic Acid
+    message: Retinol com acido salicilico pode potencializar ressecamento.
+    rationale: BHA lipofilico remove lipidos da superficie enquanto o retinol acelera turnover; pele sensiveis podem descamar mais.
+    confidence: 0.6
+    source: "Literatura cosmeceutica"
+  - id: SKIN-004
+    severity: critical
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: ingredient
+          ingredient: Benzoyl Peroxide
+    message: Peróxido de benzoila oxida e inativa o retinol na formulacao.
+    rationale: O peroxido e um oxidante forte e degrada retinoides durante o armazenamento; combinacao deve ser separada (manha/noite) ou feita com derivados encapsulados.
+    confidence: 0.85
+    source: "Literatura dermatologica"
+  - id: SKIN-005
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: ph_outside
+          low: 4.5
+          high: 7.5
+    message: pH fora de 4.5-7.5 pode acelerar degradacao do retinol.
+    rationale: Retinol e mais estavel em pH proximo de neutro; extremos acidoo alcalinos aumentam isomerizacao e oxidacao.
+    confidence: 0.6
+    source: "Estudos de estabilidade de retinoides"
+  - id: SKIN-006
+    severity: high
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+        - kind: ph_above
+          value: 4.0
+    message: Vitamina C pura perde estabilidade acima de pH 4.
+    rationale: A forma acida (L-ascorbic) exige pH 3.0-3.8 para se manter reduzida; acima de pH 4 a oxidacao acelera e a eficacia cai.
+    confidence: 0.8
+    source: "Pumori & Telang, Dermatol Surg 2013"
+  - id: SKIN-007
+    severity: critical
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+        - kind: ingredient
+          ingredient: Benzoyl Peroxide
+    message: Peroxido de benzoila oxida a vitamina C.
+    rationale: "Oxidante forte frente a um antioxidante: ambos se degradam mutuamente na formula; separar aplicacoes."
+    confidence: 0.85
+    source: "Quimica de formulacao"
+  - id: SKIN-008
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Niacinamide
+        - kind: pct_above
+          ingredient: Niacinamide
+          value: 10
+    message: Niacinamida acima de 10% nao traz beneficio comprovado adicional.
+    rationale: A maior parte das evidencias clinicas usa 2-5%; acima de 10% aumenta o risco de flushing sem ganho documentado.
+    confidence: 0.7
+    source: "Navarrete-Solis et al.; Bissett et al."
+  - id: SKIN-009
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Niacinamide
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+        - kind: ph_below
+          value: 3.5
+    message: Conflito niacinamida + vitamina C em pH muito baixo e, na pratica, pequeno.
+    rationale: "O mito da \"incompatibilidade\" vem de estudos sem formulacao: em produto final, a conversao em niacina e minima se o pH for controlado. Registramos como observacao de baixa confianca, nao como falha."
+    confidence: 0.3
+    source: "Debate de literatura; audite com teste de estabilidade"
+  - id: SKIN-010
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: sum_pct_above
+          values: [Glycolic Acid, Lactic Acid, Mandelic Acid, Salicylic Acid, Gluconolactone]
+          value: 12
+    message: Soma de exfoliantes acidos acima de 12% eleva risco de irritacao.
+    rationale: Efeitos exfoliantes sao aditivos; mesmo cada acido dentro do limite individual, a soma alta compromete a barreira.
+    confidence: 0.65
+    source: "Boas praticas de formulacao"
+  - id: SKIN-011
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: pct_above_any
+          values: [Salicylic Acid]
+          value: 2.0
+    message: Acido salicilico acima de 2% excede limite para leave-on (UE).
+    rationale: O anexo III do Reg. 1223/2009 limita acido salicilico a 2% em produtos nao enxaguaveis (com ressalvas por idade).
+    confidence: 0.9
+    source: "COSING / Reg. (EC) 1223/2009 Annex III"
+  - id: SKIN-012
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Arbutin
+        - kind: pct_above
+          ingredient: Arbutin
+          value: 2.0
+    message: Arbutina acima de 2% excede limite UE para produtos de rosto.
+    rationale: SCCS estabeleceu 2% para beta-arbutina em creme de rosto (e 0.5% para deo).
+    confidence: 0.9
+    source: "SCCS opinion; COSING"
+  - id: SKIN-013
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Phenoxyethanol
+        - kind: pct_above
+          ingredient: Phenoxyethanol
+          value: 1.0
+    message: Fenoxietanol acima de 1% excede a recomendacao SCCS.
+    rationale: O SCCS considera seguro ate 1% em cosmeticos; acima disso, rotulagem de cautela e justificativa.
+    confidence: 0.9
+    source: "SCCS/1575/16"
+  - id: SKIN-014
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Methylisothiazolinone
+    message: MIT nao e permitido em produtos leave-on na UE.
+    rationale: A proibicao leave-on vale desde 2017; presenca em creme de rosto configura nao conformidade.
+    confidence: 0.95
+    source: "Reg. (EU) 2016/1198"
+  - id: SKIN-015
+    severity: critical
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Hydroquinone
+    message: Hidroquinona e proibida em cosmeticos na UE e em varios mercados.
+    rationale: Uso permitido apenas em contexto dermatologico controlado; presenca em formula cosmesta e nao conformidade grave.
+    confidence: 0.95
+    source: "Reg. (EC) 1223/2009 Annex II"
+  - id: SKIN-016
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Triclosan
+        - kind: pct_above
+          ingredient: Triclosan
+          value: 0.3
+    message: Triclosan acima de 0.3% excede o limite regulatorio.
+    rationale: Anexo V limita a 0.3% em determinadas categorias; categorias de uso livre nao sao permitidas.
+    confidence: 0.9
+    source: "Reg. (EC) 1223/2009 Annex V"
+  - id: SKIN-017
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: sum_pct_above
+          values: [Propylparaben, Butylparaben]
+          value: 0.14
+    message: Soma propilparabeno + butilparabeno acima de 0.14% excede limite UE.
+    rationale: O anexo III limita a soma dos esteres de cadeia longa a 0.14%.
+    confidence: 0.9
+    source: "Reg. (EC) 1223/2009 Annex III"
+  - id: SKIN-018
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Homosalate
+        - kind: pct_above
+          ingredient: Homosalate
+          value: 7.34
+    message: Homosalato acima de 7.34% excede limite UE atual.
+    rationale: Apos o parecer SCCS, a UE reduziu o limite para 7.34% em produtos de rosto.
+    confidence: 0.9
+    source: "Reg. (EU) 2022/2195"
+  - id: SKIN-019
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Butyl Methoxydibenzoylmethane
+        - kind: ingredient_any
+          values: [Titanium Dioxide, Zinc Oxide, Iron Oxides]
+    message: Avobenzone com particulas inorganicas pode desestabilizar.
+    rationale: "Metais superficiais (ex.: ferro) aceleram degradacao do avobenzone; exigem revestimento das particulas ou strategies alternativas."
+    confidence: 0.6
+    source: "Literatura de fotoprotecao"
+  - id: SKIN-020
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient_count_above
+          values: [Limonene, Linalool, Citral, Geraniol, Citronellol, Eugenol, Coumarin, Benzyl Benzoate, Benzyl Salicylate]
+          value: 3
+    message: Mais de 3 alergenos de fragrancia rotulaveis na formula.
+    rationale: Cada alergeno declarado acima do limiar de rotulagem aumenta probabilidade de sensibilizacao em peles predispostas.
+    confidence: 0.5
+    source: "Reg. (EU) 2023/1545 rotulagem de alergenos"
+  - id: SKIN-021
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Alcohol
+        - kind: pct_above
+          ingredient: Alcohol
+          value: 30
+    message: Alcool etilico acima de 30% pode ressecar e irritar.
+    rationale: Em alta concentracao o etanol desengordura a superficie e compromete a barreira em uso continuo.
+    confidence: 0.7
+    source: "Boas praticas de formulacao"
+  - id: SKIN-022
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Urea
+        - kind: pct_above
+          ingredient: Urea
+          value: 20
+    message: Ureia acima de 20% tem acao queratolitica intensa.
+    rationale: Faixas altas (20-40%) sao usadas para queratose; em uso cosmetico comum causam ardencia.
+    confidence: 0.7
+    source: "Dermatologia clinica"
+  - id: SKIN-023
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Benzoyl Peroxide
+        - kind: ingredient_any
+          values: [Glycolic Acid, Lactic Acid, Salicylic Acid]
+    message: Peroxido de benzoila com exfoliantes acumula agressao a barreira.
+    rationale: Os dois mecanismos (oxidacao + exfoliacao) somam irritacao; introducao fracionada e indicada.
+    confidence: 0.6
+    source: "Protocolos de acne"
+  - id: SKIN-024
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Zinc Pyrithione
+        - kind: pct_above
+          ingredient: Zinc Pyrithione
+          value: 1.0
+    message: Piritionato de zinco acima de 1% excede o limite para rinse-off.
+    rationale: O anexo V da UE limita a 1% em produtos enxaguaveis (e 0.5% no couro cabeludo); leave-on nao e permitido.
+    confidence: 0.9
+    source: "Reg. (EU) 2022/1181"
+  - id: SKIN-025
+    severity: critical
+    category: skincare
+    when:
+      all:
+        - kind: total_pct_above
+          value: 100
+    message: Total da formula acima de 100%.
+    rationale: A soma das porcentagens deve ser 100%; acima disso a formula e matematicamente invalida.
+    confidence: 1.0
+    source: "Definicao de formula"
+  - id: SKIN-026
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ph_missing
+    message: "pH nao declarado: varios ativos exigem faixa especifica."
+    rationale: Sem pH declarado nao e possivel validar estabilidade de acidos, vitamina C e retinoides; informe o pH alvo.
+    confidence: 0.9
+    source: "Boas praticas"
+  - id: SKIN-027
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+        - kind: ingredient_absent
+          values: [Ferulic Acid, Tocopherol, Tocopheryl Acetate]
+    message: Vitamina C sem antioxidante de apoio oxida mais rapido.
+    rationale: Ferulic acid e vitamina E estabilizam o ascorbato e comprovadamente melhoram fotoprotecao da formula.
+    confidence: 0.55
+    source: "Lin et al., JAAD 2005"
+  - id: SKIN-028
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: category_absent
+          category: antioxidant
+    message: Retinol sem antioxidante de apoio degrada mais rapido.
+    rationale: Antioxidantes (tocopherol, BHT em embalagem) reduzem oxidacao do retinol durante vida de prateleira.
+    confidence: 0.5
+    source: "Estudos de estabilidade"
+  - id: SKIN-029
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Kojic Acid
+        - kind: ph_above
+          value: 6.5
+    message: Acido kojico perde efetividade em pH alcalino.
+    rationale: A quelacao de cobre responsavel pelo clareamento depende da forma acida; pH alto tambem escurece a formula.
+    confidence: 0.6
+    source: "Literatura de clareadores"
+  - id: SKIN-030
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: pct_above_any
+          values: [Glycolic Acid, Lactic Acid]
+          value: 10.0
+    message: AHA acima de 10% exige pH >= 3.5 e restricoes (UE).
+    rationale: O anexo III permite AHA ate 10% em leave-on apenas com pH igual ou acima de 3.5 e aviso de fotossensibilizacao.
+    confidence: 0.85
+    source: "Reg. (EU) 2024/996 (SCCS)"
+  - id: SKIN-031
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Menthol
+        - kind: ingredient_any
+          values: [Glycolic Acid, Lactic Acid, Salicylic Acid]
+    message: Mentol sobre pele exfoliada pode causar ardencia forte.
+    rationale: Sensacao termica do mentol e potencializada em barreira comprometida.
+    confidence: 0.5
+    source: "Boas praticas"
+  - id: SKIN-032
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Ethylhexyl Methoxycinnamate
+        - kind: ingredient
+          ingredient: Butyl Methoxydibenzoylmethane
+    message: Octinoxate pode reduzir estabilidade do avobenzone.
+    rationale: A interacao entre filtros exige teste de fotosestabilidade; em muitos paises a combinacao foi reposicionada por Tinosorb/Uvinul A.
+    confidence: 0.55
+    source: "Literatura de fotoprotecao"
+  - id: SKIN-033
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: category_sum_pct_above
+          category: oil
+          value: 40
+    message: "Alta carga de oleos: cuidado com sensacao pegajosa e comedogenicidade."
+    rationale: Oleos acima de ~40% em produtos faciais elevam risco de acne cosmetica em pele oleosa.
+    confidence: 0.45
+    source: "Boas praticas"
+  - id: SKIN-034
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Phenoxyethanol
+        - kind: ingredient
+          ingredient: Caprylyl Glycol
+    message: "Blenda fenoxietanol + caprylyl glycol: sistema conservante reforçado."
+    rationale: A combinacao e sinergica e permite reduzir a concentracao individual; positivo para preservacao.
+    confidence: 0.6
+    source: "Literatura de preservacao"
+  - id: SKIN-035
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Sodium Lauryl Sulfate
+        - kind: ingredient_absent
+          values: [Cocamidopropyl Betaine, Decyl Glucoside, Coco-Glucoside]
+    message: SLS sem surfactante de apoio tende a ser agressivo.
+    rationale: SLS puro em alta carga tem potencial irritante; blends anfonico/nao-ionico melhoram mildness.
+    confidence: 0.5
+    source: "Literatura de mildness"
+  - id: SKIN-036
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Urea
+        - kind: ingredient
+          ingredient: Salicylic Acid
+    message: Ureia + acido salicilico acumula acao queratolitica.
+    rationale: Os dois agem na queratina; para pes calosos e desejavel, para rosto pode descamar demais.
+    confidence: 0.6
+    source: "Dermatologia clinica"
+  - id: SKIN-037
+    severity: high
+    category: skincare
+    when:
+      all:
+        - kind: category_sum_pct_above
+          category: water
+          value: 30
+        - kind: category_absent
+          category: preservative
+    message: Formula aquosa sem conservante declarado.
+    rationale: Produto com mais de ~30% de agua exige sistema conservante validado; sem ele, risco microbiano grave.
+    confidence: 0.9
+    source: "ISO 11930 / boas praticas"
+  - id: SKIN-038
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Cyclopentasiloxane
+        - kind: pct_above
+          ingredient: Cyclopentasiloxane
+          value: 30
+    message: D5 acima de 30% merece revisao ambiental.
+    rationale: Ciclossiloxanos volateis (D5/D6) tem restricoes ambientais em varios mercados; substitutes estao disponiveis.
+    confidence: 0.5
+    source: "Regulacao ambiental (ECHA)"
+  - id: SKIN-039
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Alcohol
+        - kind: pct_above
+          ingredient: Alcohol
+          value: 20
+        - kind: ingredient
+          ingredient: Ascorbic Acid
+    message: Base alcoholica alta com vitamina C pura reduz estabilidade.
+    rationale: O etanol dissolvendo oxigenio e removendo lipidos acelera a oxidacao do ascorbato; derivados estaveis ou veiculo anidro sao alternativas.
+    confidence: 0.5
+    source: "Estudos de estabilidade de ascorbato"
+  - id: SKIN-040
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Camphor
+        - kind: pct_above
+          ingredient: Camphor
+          value: 1.0
+    message: Canfora acima de 1% em produto facial e desnecessariamente sensibilizante.
+    rationale: Acao anti-irritante oral historica nao se aplica leave-on; carga alta so aumenta risco.
+    confidence: 0.5
+    source: "Boas praticas"
+  - id: SKIN-041
+    severity: medium
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Parfum
+        - kind: ingredient
+          ingredient: Alcohol
+        - kind: pct_above
+          ingredient: Alcohol
+          value: 20
+    message: "Fragrancia em base alcoolica alta: evaporacao concentra alergenos."
+    rationale: Perfumes com muito alcool liberam alergenos volateis mais rapido; avaliar lista EU 2023/1545.
+    confidence: 0.45
+    source: "Reg. (EU) 2023/1545"
+  - id: SKIN-042
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Sodium Hyaluronate
+        - kind: category_sum_pct_above
+          category: humectant
+          value: 15
+    message: "Carga alta de umectantes: agradecimento a agua e fundamental."
+    rationale: Acido hialuronico e umectantes precisam de agua disponivel; em clima seco sem oclusao podem puxar agua da pele.
+    confidence: 0.4
+    source: "Literatura de hidratacao"
+  - id: SKIN-043
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Resveratrol
+        - kind: ph_outside
+          low: 3.0
+          high: 8.0
+    message: pH extremo degrada polifenois como resveratrol.
+    rationale: Polifenois sao mais estaveis em faixa acida-neutra; pH acima de 8 escurece e oxida.
+    confidence: 0.5
+    source: "Estudos de estabilidade"
+  - id: SKIN-044
+    severity: info
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Niacinamide
+        - kind: ingredient
+          ingredient: Zinc PCA
+    message: "Niacinamida + zinc PCA: dupla de controle de oleosidade com boa base de evidencia."
+    rationale: Combinacao frequente para pele oleosa; nao ha conflito conhecido em faixas usuais.
+    confidence: 0.6
+    source: "Literatura de skincare"
+  - id: SKIN-045
+    severity: regulatory
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Retinol
+        - kind: pct_above
+          ingredient: Retinol
+          value: 0.3
+    message: Retinol acima de 0.3% merece revisao contra limite regulatorio recente.
+    rationale: A UE estabeleceu limites para vitamina A (equivalente retinol 0.05% corpo/0.3% rosto em RE); formule com margem e declare o equivalente.
+    confidence: 0.6
+    source: "Reg. (EU) 2024/996"
+  - id: SKIN-046
+    severity: low
+    category: skincare
+    when:
+      all:
+        - kind: ingredient
+          ingredient: Bakuchiol
+        - kind: ingredient
+          ingredient: Retinol
+    message: "Bakuchiol + retinol: combinacao divulgada como sinergica, mas evidencia em formulacao e limitada."
+    rationale: Estudos clinicos combinados sao escassos; trate como hipotese, nao como fato.
+    confidence: 0.35
+    source: "Debate de literatura"

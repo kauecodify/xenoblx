@@ -1,0 +1,25 @@
+{
+  "name": "CedulaViva — cedula estudantil digital auditavel",
+  "short_name": "CedulaViva",
+  "description": "Digital student card in real 3D with field-by-field audit history, offline-first and LGPD-friendly. Black and white design with cyan logo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22d3ee",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='24' fill='%23000000'/%3E%3Crect x='14' y='14' width='164' height='164' rx='16' fill='none' stroke='%2322d3ee' stroke-width='4'/%3E%3Ctext x='96' y='120' font-size='72' font-family='sans-serif' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='64' fill='%23000000'/%3E%3Crect x='38' y='38' width='436' height='436' rx='44' fill='none' stroke='%2322d3ee' stroke-width='10'/%3E%3Ctext x='256' y='320' font-size='192' font-family='sans-serif' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

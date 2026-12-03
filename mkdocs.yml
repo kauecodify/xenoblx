@@ -1,0 +1,17 @@
+site_name: xenoblx
+site_description: Framework de formulacao cosmestica auditavel + CedulaViva 3D
+repo_url: https://github.com/kauecodify/xenoblx
+theme:
+  name: mkdocs
+  hljs_languages:
+    - yaml
+    - bash
+nav:
+  - Inicio: index.md
+  - Guia de regras: rules.md
+  - API: api.md
+  - CedulaViva: cedulaviva.md
+  - Benchmark: https://github.com/kauecodify/xenoblx/blob/main/BENCHMARK.md
+  - Usabilidade: https://github.com/kauecodify/xenoblx/blob/main/USABILITY.md
+  - Roadmap: https://github.com/kauecodify/xenoblx/blob/main/ROADMAP.md
+  - Status: https://github.com/kauecodify/xenoblx/blob/main/STATUS.md

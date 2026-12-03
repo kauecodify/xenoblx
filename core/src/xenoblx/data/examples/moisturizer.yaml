@@ -1,0 +1,26 @@
+name: "Hidratante barreira"
+ph: 5.5
+claim: "Hidratação 24h"
+process: "Emulsao O/A: aquecer fases a 70C, homogeneizar, resfriar com agitacao."
+components:
+  - {inci: Water, pct: 55.0, phase: water}
+  - {inci: Glycerin, pct: 5.0, phase: water}
+  - {inci: Butylene Glycol, pct: 3.0, phase: water}
+  - {inci: Caprylic/Capric Triglyceride, pct: 10.0, phase: oil}
+  - {inci: Simmondsia Chinensis Seed Oil, pct: 5.0, phase: oil}
+  - {inci: Squalane, pct: 4.0, phase: oil}
+  - {inci: Cetearyl Alcohol, pct: 3.0, phase: oil}
+  - {inci: Glyceryl Stearate, pct: 3.0, phase: oil}
+  - {inci: Dimethicone, pct: 2.0, phase: oil}
+  - {inci: Ceramide NP, pct: 0.2, phase: oil}
+  - {inci: Cholesterol, pct: 0.3, phase: oil}
+  - {inci: Panthenol, pct: 1.0, phase: water}
+  - {inci: Sodium Hyaluronate, pct: 0.2, phase: water}
+  - {inci: Tocopherol, pct: 0.3, phase: oil}
+  - {inci: Phenoxyethanol, pct: 0.8, phase: water}
+  - {inci: Ethylhexylglycerin, pct: 0.5, phase: water}
+  - {inci: Xanthan Gum, pct: 0.3, phase: water}
+  - {inci: Carbomer, pct: 0.2, phase: water}
+  - {inci: Sodium Hydroxide, pct: 0.1, phase: water}
+  - {inci: Disodium EDTA, pct: 0.1, phase: water}
+  - {inci: Citric Acid, pct: 0.2, phase: water}

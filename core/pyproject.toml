@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xenoblx-core"
+version = "0.1.0"
+description = "Auditable computational cosmetic formulation framework: resolve, observe, predict, optimize, discourse."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "xenoblx contributors" }]
+keywords = ["cosmetics", "cheminformatics", "rdkit", "hansen-solubility", "formulation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+    "pydantic>=2.5",
+    "PyYAML>=6.0",
+    "rdkit>=2023.9",
+    "numpy>=1.26",
+    "optuna>=3.5",
+]
+
+[project.optional-dependencies]
+app = ["fastapi>=0.110", "uvicorn>=0.27", "sqlmodel>=0.0.16", "httpx>=0.27"]
+dev = ["pytest>=8.0", "pytest-cov>=4.1", "mypy>=1.8", "ruff>=0.2", "types-PyYAML"]
+
+[project.scripts]
+xenoblx = "xenoblx.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kauecodify/xenoblx"
+Documentation = "https://github.com/kauecodify/xenoblx#readme"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+xenoblx = ["data/**/*.yaml", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+
+[[tool.mypy.overrides]]
+module = ["rdkit.*", "optuna.*"]
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/xenoblx/resolve.py" = ["B009"]
+"src/xenoblx/observe.py" = ["B009"]
+
+[tool.coverage.run]
+source = ["xenoblx"]

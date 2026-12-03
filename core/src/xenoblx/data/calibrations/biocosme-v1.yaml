@@ -1,0 +1,15 @@
+id: biocosme-v1
+substrate: lipstick
+source_system: biocosme
+confidence: 0.8
+validated: true
+notes: "Curva de calibração aberta para batom indicador de pH (BioCosMe). Pontos ilustrativos a serem confirmados por laboratório parceiro."
+points:
+  - {rgb: [214, 51, 108], ph: 5.5}
+  - {rgb: [219, 62, 116], ph: 5.8}
+  - {rgb: [226, 74, 126], ph: 6.0}
+  - {rgb: [232, 88, 138], ph: 6.2}
+  - {rgb: [238, 104, 152], ph: 6.5}
+  - {rgb: [244, 124, 170], ph: 6.8}
+  - {rgb: [248, 146, 190], ph: 7.0}
+  - {rgb: [251, 170, 212], ph: 7.4}

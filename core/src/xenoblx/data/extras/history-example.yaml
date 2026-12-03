@@ -1,0 +1,7 @@
+name: "Histórico exemplo - cabelo tingido com descoloração"
+treatments:
+  - {kind: coloring, date_offset_weeks: 24, intensity: 0.8}
+  - {kind: heat, date_offset_weeks: 20, intensity: 1.2}
+  - {kind: bleach, date_offset_weeks: 12, intensity: 1.5}
+  - {kind: progressive, date_offset_weeks: 4, intensity: 1.0}
+baseline_porosity: 0.25
